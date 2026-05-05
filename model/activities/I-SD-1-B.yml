@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9a5f26d77f204467bdda7ffa09109d73
+
+#Link to the practice level that this activity belongs to
+level: 5015427608de428cba3c324772fb4191
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 77a5f467ffe140e2a2839bb522e82c4e
+
+#The title of this activity
+title: Proteger secretos de aplicación en configuración y código
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Acceso definido y limitado a tus secretos de producción
+
+#A one sentence description of the activity
+shortDescription: Introduce medidas básicas de protección para limitar el acceso a tus secretos de producción.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Los desarrolladores no deben tener acceso a secretos o credenciales de entornos de producción. Dispón de un mecanismo para proteger adecuadamente los secretos de producción, por ejemplo mediante (i) que personas específicas los añadan a los ficheros de configuración relevantes durante el despliegue (principio de separación de funciones) o (ii) cifrando los secretos de producción contenidos en los ficheros de configuración de antemano.
+
+  No utilices secretos de producción en ficheros de configuración para entornos de desarrollo o pruebas, ya que tales entornos pueden tener una postura de seguridad significativamente menor. Del mismo modo, no mantengas secretos sin proteger en ficheros de configuración almacenados en repositorios de código.
+
+  Almacena credenciales y secretos sensibles para sistemas de producción con cifrado en reposo en todo momento. Considera usar una herramienta específica para ello. Gestiona la administración de claves cuidadosamente para que solo el personal responsable de los despliegues de producción pueda acceder a estos datos.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: TBS.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Desarrollador
+- Administrador
+- Ingeniero de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

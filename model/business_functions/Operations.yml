@@ -1,0 +1,29 @@
+# ===========================================================
+# OWASP SAMM2 Business Function
+# ===========================================================
+#Link to the model, using its unique identifier
+model: SAMM20
+
+#Unique identifier (GUID) that can be used to refer to this function
+#Please generate another identifier for your specific function..
+id: 942d679b0c9e41909f8bde728fdb1259
+
+#Official name of the Business Function
+name: Operaciones
+
+#A multi-paragraph description of the Business Function
+description: |
+  La Función de Negocio de Operaciones engloba aquellas actividades necesarias para garantizar que la confidencialidad, integridad y disponibilidad se mantengan a lo largo de toda la vida operacional de una aplicación y sus datos asociados. Una mayor madurez respecto a esta Función de Negocio proporciona una mayor garantía de que la organización es resiliente ante disrupciones operacionales y responde adecuadamente a los cambios en el panorama operacional.
+
+#The color to be used to render the function and its subelements, in Hex RGB
+color:
+  #228B22
+
+#The logo to be used to render the function
+logo: https://icon-library.net/icon/operations-icon-13.html
+
+#The relative order of the Business Function within the core model
+order: 5
+
+#Type Classification of the Document
+type: Function

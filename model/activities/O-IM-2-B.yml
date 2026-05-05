@@ -1,0 +1,52 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Incident Response, Level 2
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 390bec725b8344a289d5386026925947
+
+#Link to the practice level that this activity belongs to
+level: 439406325e6645519c149da3e05a7d9d
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d6dd8813c5074350b5614b92f2dec60d
+
+#The title of this activity
+title: Definir un proceso de respuesta ante incidentes
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión y manejo eficiente de la mayoría de incidentes de seguridad
+
+#A one sentence description of the activity
+shortDescription: Establecer un proceso formal de respuesta ante incidentes y asegurar que el personal esté adecuadamente capacitado en la ejecución de sus funciones.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Establecer y documentar el proceso formal de respuesta ante incidentes de seguridad. Asegurar que la documentación incluya información como:
+
+  * escenarios más probables o comunes de incidentes de seguridad e instrucciones de alto nivel para su manejo; para tales escenarios, utilizar también el conocimiento público sobre posibles incidentes relevantes de terceros
+  * reglas para la clasificación de cada incidente
+  * reglas para la implicación de diferentes partes interesadas incluidas la dirección senior, Relaciones Públicas, Asesoría Legal, privacidad, Recursos Humanos, autoridades externas (cumplimiento de la ley) y clientes; especificar el plazo obligatorio para hacerlo, si es necesario
+  * el proceso para realizar análisis de causa raíz y documentación de sus resultados
+
+  Asegurar que un equipo de respuesta ante incidentes competente y adecuadamente capacitado esté disponible tanto durante como fuera del horario comercial. Definir cronogramas de actuación y una sala de crisis. Mantener las herramientas de hardware y software actualizadas y listas para usar en cualquier momento.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: c404aa4f711e4f4e9e71faea22f7fb5c
+
+#Link to the practice level that this activity belongs to
+level: 2a29c1f7d6954785b8d42d637a752f94
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 09f4b814a3444b329a7c9c7f54152ffe
+
+#The title of this activity
+title: Desarrollar procedimientos de prueba
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión común de cómo alcanzar el cumplimiento de políticas de seguridad para equipos de producto
+
+#A one sentence description of the activity
+shortDescription: Desarrollar requisitos de seguridad aplicables a todas las aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Para asistir en la implementación continua y verificación del cumplimiento de políticas y estándares, desarrollar requisitos de seguridad de aplicaciones y scripts de prueba apropiados relacionados con cada requisito aplicable. Organizar estos documentos en bibliotecas y ponerlos a disposición de todos los equipos de aplicaciones en formatos más conducentes para su inclusión en cada aplicación. Etiquetar claramente los documentos y vincularlos a las políticas y estándares que representan, para asistir con las actualizaciones y mantenimiento continuo. Versionar políticas y estándares e incluir registros de cambios detallados con cada actualización iterativa para facilitar la inclusión continua en diferentes SDLC de productos.
+
+  Redactar requisitos de seguridad de aplicaciones en un formato coherente con los procesos existentes de gestión de requisitos. Es posible que necesite más de una versión dirigida a diferentes metodologías de desarrollo o tecnologías. El objetivo es facilitar que varios equipos de producto incorporen políticas y estándares en sus ciclos de vida de desarrollo existentes con interpretación mínima de requisitos.
+
+  Los scripts de prueba ayudan a reforzar los requisitos de seguridad de aplicaciones mediante expectativas claras de la funcionalidad de la aplicación, y guían los esfuerzos de prueba automatizados o manuales que ya pueden formar parte del proceso de desarrollo. Estos esfuerzos no solo ayudan a cada equipo a establecer el estado actual del cumplimiento de las políticas y estándares existentes, sino que también garantizan el cumplimiento a medida que las aplicaciones continúan cambiando.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

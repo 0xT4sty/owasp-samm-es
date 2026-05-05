@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Configuration Hardening, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 47bff9a57f0344eeb4b083f1c2b1bb7e
+
+#Link to the practice level that this activity belongs to
+level: 8cb942eff46d41f38e6edc11849744a6
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 786b3d7b39cd49a88090554a275f04a6
+
+#The title of this activity
+title: Aplicar endurecimiento de mejor esfuerzo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Configuración básica endurecida de tus componentes
+
+#A one sentence description of the activity
+shortDescription: Realiza endurecimiento de mejor esfuerzo de configuraciones, basado en información fácilmente disponible.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Comprendiendo la importancia de asegurar los stacks tecnológicos que utilizas, aplica configuración segura a los elementos del stack, basándote en orientación fácilmente disponible (p. ej., proyectos de código abierto, documentación de proveedores, artículos de blog). Cuando tus equipos desarrollen guías de configuración para sus aplicaciones, basadas en prueba y error e información recopilada por miembros del equipo, anímales a compartir sus aprendizajes en toda la organización.
+
+  Identifica elementos clave de stacks tecnológicos comunes y establece estándares de configuración para los mismos, basados en las experiencias de los equipos sobre qué funciona.
+
+  En este nivel de madurez, aún no tienes un proceso formal para gestionar líneas base de configuración. Las configuraciones pueden no aplicarse de manera coherente en aplicaciones e implementaciones, y la supervisión del cumplimiento es probable que sea inexistente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+- 27cdd2a336a44e56a42632c7a78fcf4f   #D-SA-1-B
+
+#Type Classification of the Document
+type: Activity

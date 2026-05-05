@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f1cac3c2e724823b3b48a7e797520b4
+
+#Link to the practice level that this activity belongs to
+level: 420074f071fb4ab6b6ee6ef44c4f4f1c
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 43d347fd280845718f16ccc811e5d942
+
+#The title of this activity
+title: Impulsar el programa de seguridad mediante métricas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Mejora continua de tu programa según los resultados
+
+#A one sentence description of the activity
+shortDescription: Influir en la estrategia basándose en las métricas y las necesidades organizacionales.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Definir directrices para influir en el programa de Seguridad de Aplicaciones basándose en los KPIs y otras métricas de seguridad de aplicaciones. Estas directrices combinan la madurez del proceso de desarrollo de aplicaciones y los procedimientos con diferentes métricas para hacer el programa más eficiente. Los siguientes ejemplos muestran una relación entre mediciones y formas de evolucionar y mejorar la seguridad de aplicaciones:
+
+  * Enfocarse en la madurez del ciclo de vida del desarrollo reduce el coste relativo por defecto aplicando la seguridad de forma proactiva.
+  * Monitorizar el equilibrio entre métricas de esfuerzo, resultado y entorno mejora la eficiencia del programa y justifica automatización adicional y otros métodos para mejorar las líneas base de seguridad de aplicaciones en general.
+  * Las Prácticas de Seguridad individuales podrían proporcionar indicadores de éxito o fracaso de iniciativas individuales de seguridad de aplicaciones.
+  * Las métricas de esfuerzo ayudan a asegurar que el trabajo de seguridad de aplicaciones se dirija a las tecnologías y disciplinas más relevantes e importantes.
+
+  Al definir la estrategia general de métricas, mantén el objetivo final presente y define qué decisiones se pueden tomar como resultado de cambios en los KPIs y métricas lo antes posible, para ayudar a orientar el desarrollo de métricas.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+- c1778728d66e4b83b59a42405a90598a   #G-SM-2-A
+
+#Type Classification of the Document
+type: Activity

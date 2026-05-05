@@ -1,0 +1,60 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 55bf5184ff7d4b76a444e52a28c803d9
+
+#Link to the practice level that this activity belongs to
+level: b55c7a41eba747678a65651f5ccacaf2
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 15d73a64818c43019504c8d938ca2434
+
+#The title of this activity
+title: Definir métricas avanzadas de defectos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Mejora del aprendizaje a partir de defectos de seguridad en su organización
+
+#A one sentence description of the activity
+shortDescription: Recopilar métricas estandarizadas de gestión de defectos y utilizar estas también para la priorización de iniciativas impulsadas centralmente.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Definir, recopilar y calcular métricas unificadas en toda la organización. Estas podrían incluir:
+
+  * Cantidad total de actividades de verificación y defectos identificados.
+  * Tipos y gravedades de los defectos identificados.
+  * Tiempo para detectar y tiempo para resolver defectos.
+  * Ventanas de exposición de defectos presentes en sistemas en producción.
+  * Número de regresiones / vulnerabilidades reabierturas.
+  * Cobertura de actividades de verificación para componentes de software particulares.
+  * Cantidad de riesgo aceptado.
+  * Proporción de incidentes de seguridad causados por defectos de seguridad desconocidos o no documentados.
+
+  Generar un informe regular (por ejemplo, mensual) para una audiencia apropiada. Esto llegaría típicamente a audiencias como gestores, oficiales de seguridad e ingenieros. Utilizar la información del informe como entrada para su estrategia de seguridad, por ejemplo, mejorando las formaciones o actividades de verificación de seguridad.
+
+  Compartir los detalles técnicos más prominentes o interesantes sobre defectos de seguridad, incluyendo la estrategia de corrección con otros equipos una vez que estos defectos estén solucionados, por ejemplo, en una reunión periódica de intercambio de conocimiento. Esto ayudará a escalar el efecto de aprendizaje de los defectos en toda la organización y limitar su aparición en el futuro.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: PDP.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Oficial de Seguridad
+- Campeón de Seguridad
+- Gestor
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: fa340fa1816244d79f369ae82e998368
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 66fb99798fe946e4979a2de98e9d6f8b
+
+#Official name of this practice
+name: Pruebas Orientadas a Requisitos
+
+#Abbreviation of this practice
+shortName: RT
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se centra en utilizar tanto pruebas de seguridad positivas (verificación de controles) como negativas (pruebas de mal uso/abuso) basadas en requisitos (historias de usuario).
+
+#A multi-paragraph description of the security practice
+longDescription: |2
+
+  El objetivo de la práctica de Pruebas Orientadas a Requisitos (RT) es garantizar que los controles de seguridad implementados funcionen según lo esperado y satisfagan los requisitos de seguridad declarados del proyecto. Para ello, construye incrementalmente un conjunto de casos de prueba y regresión de seguridad y los ejecuta regularmente.
+
+  Un aspecto clave de esta práctica es su atención tanto a las pruebas positivas como negativas. Las primeras verifican que los controles de seguridad de la aplicación satisfacen los requisitos de seguridad declarados y validan su correcto funcionamiento. Estos requisitos suelen ser de naturaleza funcional. Las pruebas negativas abordan la calidad de la implementación de los controles de seguridad y tienen como objetivo detectar defectos de diseño inesperados y errores de implementación mediante pruebas de mal uso y abuso. En sus formas más avanzadas, la práctica promueve pruebas de estrés de seguridad, como ataques de denegación de servicio, y se esfuerza por mejorar continuamente la seguridad de la aplicación automatizando consistentemente pruebas unitarias de seguridad y creando pruebas de regresión de seguridad para todos los errores identificados y corregidos.
+
+  Aunque tanto la práctica de Pruebas Orientadas a Requisitos como la de Pruebas de Seguridad se ocupan de pruebas de seguridad, la primera se centra en verificar la implementación correcta de los requisitos de seguridad, mientras que la segunda tiene como objetivo descubrir debilidades técnicas de implementación en una aplicación, independientemente de los requisitos.
+
+#The relative order of this practice in the business function
+order: 2
+
+#Who's the "owner" of this practice
+assignee: Nessim Kisserli
+
+#Indication of progress to keep track of overall status
+progress: 42
+#Type Classification of the Document
+type: Practice

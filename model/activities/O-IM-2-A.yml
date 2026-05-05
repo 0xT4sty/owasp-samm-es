@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Incident Detection, Level 2
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: ff8a6a08dc684f38ab74b9db9584f0a5
+
+#Link to the practice level that this activity belongs to
+level: 439406325e6645519c149da3e05a7d9d
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 5bcb52375a0f4085bb12266c9ecfa84d
+
+#The title of this activity
+title: Definir un proceso de detección de incidentes
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección oportuna y consistente de incidentes de seguridad esperados
+
+#A one sentence description of the activity
+shortDescription: Seguir un proceso establecido y bien documentado para la detección de incidentes, con énfasis en la evaluación automatizada de registros.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Establecer un propietario dedicado para el proceso de detección de incidentes, poner a disposición de todos los interesados en el proceso documentación clara, y asegurar que se revise y actualice regularmente según sea necesario. Asegurar que los empleados responsables de la detección de incidentes sigan este proceso (por ejemplo, mediante capacitación).
+
+  El proceso típicamente se basa en un alto grado de automatización, recopilando y correlacionando datos de registros de diferentes fuentes, incluyendo registros de aplicaciones. Puede agregar registros en un lugar centralizado, si es apropiado. Verificar periódicamente la integridad de los datos analizados. Si agrega una nueva aplicación, asegurar que el proceso la cubra dentro de un período razonable de tiempo.
+
+  Detectar posibles incidentes de seguridad utilizando una lista de verificación disponible. La lista de verificación debe cubrir vectores de ataque esperados y cadenas de muerte conocidas o esperadas. Evaluar y actualizar regularmente.
+
+  Cuando determine que un evento es un incidente de seguridad (con un nivel de confianza suficientemente alto), notificar inmediatamente al personal responsable, incluso fuera del horario de oficina. Realizar análisis adicional, según sea apropiado, e iniciar el proceso de escalada.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

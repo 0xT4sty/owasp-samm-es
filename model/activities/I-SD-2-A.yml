@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9ec70d6f7ddb4cb6b37928f9994c6049
+
+#Link to the practice level that this activity belongs to
+level: 3e89d1fa6cba4516a3ec446faaab5b84
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 1f3a9306778f4539a437d9f19232cda7
+
+#The title of this activity
+title: Automatizar el despliegue e integrar controles de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Proceso de despliegue eficiente con herramientas de seguridad integradas
+
+#A one sentence description of the activity
+shortDescription: Automatizar el proceso de despliegue en todas las etapas e introducir pruebas de verificación de seguridad sensatas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Automatizar el proceso de despliegue para cubrir varias etapas, de modo que no se requieran pasos de configuración manual y se elimine el riesgo de errores humanos aislados. Garantizar y verificar que el despliegue sea consistente en todas las etapas.
+
+  Integrar controles de seguridad automatizados en el proceso de despliegue, por ejemplo, utilizando pruebas dinámicas de seguridad de aplicaciones (DAST) y herramientas de escaneo de vulnerabilidades. Asimismo, verificar la integridad de los artefactos desplegados cuando sea pertinente. Registrar los resultados de estas pruebas de forma centralizada y tomar las acciones necesarias. Garantizar que en caso de detectarse defectos, se notifique automáticamente al personal relevante. En caso de que se identifiquen problemas que superen la criticidad predefinida, detener o revertir el despliegue automáticamente o introducir un flujo de aprobación manual separado para que esta decisión quede registrada, con una explicación para la excepción.
+
+  Contabilizar y auditar todos los despliegues a todas las etapas. Disponer de un sistema para registrar cada despliegue, incluyendo información sobre quién lo realizó, la versión del software desplegada y cualquier variable relevante específica del despliegue.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Administrador
+- Ingeniero de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

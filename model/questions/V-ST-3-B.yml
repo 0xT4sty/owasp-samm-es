@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: a395d69917b947b28d5995738d716283
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: 51466c3df15b45119e3fc68293f16034
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: b73bf8f0462340659e252e6471c6e831
+
+#One-sentence description of the criterium
+text: ¿Utiliza los resultados de las pruebas de seguridad para mejorar el ciclo de vida del desarrollo?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Utiliza resultados de otras actividades de seguridad para mejorar las pruebas de seguridad integradas durante el desarrollo
+- Revisa los resultados de las pruebas e los incorpora en la capacitación de concienciación sobre seguridad y en los manuales de pruebas de seguridad
+- Los interesados revisan los resultados de las pruebas y los gestionan de conformidad con la gestión de riesgos de la organización
+type: Question

@@ -1,0 +1,27 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: bf536a9305134a769adbd414652054ee
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 70d6044a223b402c8e2b6f9d1e936641
+
+#One-sentence description of the criterium
+text: ¿Está formalmente descrito tu proceso de compilación completo?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Dispones de información suficiente para recrear los procesos de compilación
+- Tu documentación de compilación está actualizada
+- Tu documentación de compilación se almacena en una ubicación accesible
+- Se crean sumas de verificación de los artefactos producidos durante la compilación para facilitar la verificación posterior
+- Endurecimiento de las herramientas utilizadas dentro del proceso de compilación
+type: Question

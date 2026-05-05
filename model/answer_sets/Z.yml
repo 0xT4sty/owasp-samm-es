@@ -1,0 +1,32 @@
+# ===========================================================
+# OWASP SAMM2 Answer Set - Z
+# ===========================================================
+# Unique identifier (GUID) used to refer to this maturity level.
+# Please generate another identifier for your specific maturity level.
+id: 51466c3df15b45119e3fc68293f16034
+
+# Different answers with their properties. We use 4 levels or answers
+values:
+    #lowest level
+- text: No
+  value: 0
+  weight: 1
+  order: 0
+    #second level
+- text: Sí, pero lo mejoramos de forma ad-hoc
+  value: 0.25
+  weight: 1
+  order: 1
+    #third level
+- text: Sí, lo mejoramos regularmente
+  value: 0.5
+  weight: 1
+  order: 2
+    #highest level
+- text: Sí, lo mejoramos continuamente
+  value: 1
+  weight: 1
+  order: 3
+
+# Type Classification of the Document
+type: AnswerSet

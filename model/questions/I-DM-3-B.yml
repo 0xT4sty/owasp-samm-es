@@ -1,0 +1,26 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: f2a309b82fbc46cfb2f11c9cde20dc0a
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 0247b5b573b843609fdff791a1cc7c1b
+
+#One-sentence description of the criterium
+text: ¿Evalúas regularmente la eficacia de tus métricas de seguridad de modo que su aportación ayude a impulsar tu estrategia de seguridad?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Has analizado la eficacia de las métricas de seguridad al menos una vez en el último año
+- Donde es posible, verificas la corrección de los datos automáticamente
+- Las métricas se agregan con otras fuentes como inteligencia de amenazas o gestión de incidentes
+- Has derivado al menos una actividad estratégica de las métricas en el último año
+type: Question

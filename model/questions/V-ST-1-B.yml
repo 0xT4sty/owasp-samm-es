@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: b3b20a75740c4880a21ad9aa0c1298c7
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: 612bf4ec249f4e9d86f9e36dbf511821
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 77dd81adf35f43608408e548c4972136
+
+#One-sentence description of the criterium
+text: ¿Realiza revisiones manuales de la calidad de seguridad de componentes seleccionados de alto riesgo?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Existen criterios que ayudan al revisor a enfocarse en componentes de alto riesgo
+- Personal cualificado realiza revisiones siguiendo directrices documentadas
+- Aborda los hallazgos de acuerdo con la política de gestión de defectos de la organización
+type: Question

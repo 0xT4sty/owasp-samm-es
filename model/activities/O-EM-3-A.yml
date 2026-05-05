@@ -1,0 +1,54 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Configuration Hardening, Level 3
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 47bff9a57f0344eeb4b083f1c2b1bb7e
+
+#Link to the practice level that this activity belongs to
+level: 1cb6e197ca8245eca65b0ecbdd784720
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 3156ab7b516e4550893427face9f86bc
+
+#The title of this activity
+title: Realizar monitorización continua de configuración
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Vista clara de las configuraciones de componentes para evitar incumplimientos
+
+#A one sentence description of the activity
+shortDescription: Monitorizar activamente las configuraciones para detectar incumplimientos respecto a líneas base establecidas y tratar las ocurrencias detectadas como defectos de seguridad.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Monitorizar activamente las configuraciones de seguridad de los componentes tecnológicos desplegados, realizando verificaciones periódicas contra líneas base establecidas. Garantizar que los resultados de las verificaciones de configuración estén fácilmente disponibles mediante informes publicados y paneles de control.
+
+  Cuando detecte configuraciones que no cumplan con las líneas base, trate cada ocurrencia como un hallazgo de seguridad y gestione las acciones correctivas dentro de su práctica establecida de Gestión de Defectos.
+
+  Pueden obtenerse mejoras adicionales mediante medidas automatizadas, tales como configuraciones «autorreparables» y alertas de gestión de información y eventos de seguridad (SIEM).
+
+  Como parte del proceso de actualización de componentes (por ejemplo, nuevas versiones, parches de proveedor), revise las líneas base y guías de configuración correspondientes, actualizándolas según sea necesario para mantener su relevancia y precisión. Revise otras líneas base y guías de configuración al menos una vez al año.
+
+  Revise periódicamente su proceso de gestión de líneas base, incorporando retroalimentación y lecciones aprendidas de los equipos que aplican y mantienen las líneas base de configuración y guías de configuración.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

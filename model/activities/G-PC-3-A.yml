@@ -1,0 +1,45 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: c404aa4f711e4f4e9e71faea22f7fb5c
+
+#Link to the practice level that this activity belongs to
+level: 61ae1e4268b24d7986805658c89b5e54
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: fe7afe5fc04742bcbe476d4ba37d8091
+
+#The title of this activity
+title: Medir el cumplimiento de políticas y estándares
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión del cumplimiento de su organización con respecto a políticas y estándares
+
+#A one sentence description of the activity
+shortDescription: Medir e informar sobre el estado de adherencia de cada aplicación a políticas y estándares.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar un programa para medir el cumplimiento de cada aplicación con las políticas y estándares existentes. Los requisitos obligatorios deben ser justificados e informados de manera consistente en todos los equipos. Siempre que sea posible, vincular el estado de cumplimiento a pruebas automatizadas e informar con cada versión. La información de cumplimiento incluye la versión de políticas y estándares y factores de cobertura de código apropiados.
+
+  Alentar a los equipos no conformes a revisar los recursos disponibles, tales como requisitos de seguridad y scripts de prueba, para asegurar que el incumplimiento no sea resultado de una orientación inadecuada. Dirigir los problemas derivados de orientación insuficiente a los equipos responsables de publicar requisitos de aplicación y scripts de prueba, para incluirlos en futuras versiones. Escalar los problemas derivados de la incapacidad de cumplir con políticas y estándares a los equipos que se encargan de la gestión de riesgos de seguridad de aplicaciones.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

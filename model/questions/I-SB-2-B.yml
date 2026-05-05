@@ -1,0 +1,27 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 857a43e335ba467598eca99d48ea0076
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: ef798e60155d453186364c94a8f8935d
+
+#One-sentence description of the criterium
+text: ¿Gestionas el riesgo de dependencias de terceros mediante un proceso formal?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Mantienes un listado de dependencias aprobadas que cumplen criterios predefinidos
+- Evalúas automáticamente las dependencias respecto a nuevas CVE y alertas al personal responsable
+- Detectas y alertas automáticamente sobre cambios de licencia con posible impacto en el uso legal de la aplicación
+- Realizas un seguimiento y alertas sobre el uso de dependencias sin mantenimiento
+- Detectas y eliminas de forma fiable dependencias innecesarias del software
+type: Question

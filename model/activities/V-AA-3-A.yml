@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 77ca4b5e7ebc42558109829dffc2b80d
+
+#Link to the practice level that this activity belongs to
+level: 83ea8aaab3384b41b785107613ee4d86
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 9d0433c5133c4a4c9c16ae84abe9a235
+
+#The title of this activity
+title: Verificar la efectividad de los componentes de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Garantía de efectividad de los controles arquitectónicos
+
+#A one sentence description of the activity
+shortDescription: Revisión de la efectividad de los componentes arquitectónicos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Revisa la efectividad de los componentes arquitectónicos y sus mecanismos de seguridad proporcionados en términos de alineación con la estrategia global de la organización, y examina minuciosamente el grado de disponibilidad, escalabilidad y preparación empresarial de las soluciones de seguridad elegidas. Aunque las elecciones tácticas para una aplicación particular pueden tener sentido en contextos específicos, es importante mantener la perspectiva global y garantizar la preparación futura de la solución diseñada.
+
+  Canaliza cualquier hallazgo hacia la gestión de defectos para desencadenar mejoras adicionales en la arquitectura.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

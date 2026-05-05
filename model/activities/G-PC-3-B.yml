@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2919e1f19aec4f018da94a3e8733f37d
+
+#Link to the practice level that this activity belongs to
+level: 61ae1e4268b24d7986805658c89b5e54
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: e7ba346fabdc44beb47e2c67c14a6726
+
+#The title of this activity
+title: Medir el cumplimiento de requisitos externos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión del cumplimiento normativo de su organización con los impulsores de cumplimiento externos
+
+#A one sentence description of the activity
+shortDescription: Medir e informar sobre el cumplimiento de cada aplicación con requisitos de terceros.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar un programa para medir e informar sobre el estado de cumplimiento entre diferentes aplicaciones. Los requisitos de las aplicaciones y los scripts de prueba ayudan a determinar el estado de cumplimiento. Aproveche la automatización de pruebas para detectar rápidamente regresiones de cumplimiento en aplicaciones que se actualizan frecuentemente y garantice que el cumplimiento se mantenga en las diferentes versiones de la aplicación. Cuando las pruebas completamente automatizadas no sean posibles, los equipos de garantía de calidad, auditoría interna o seguridad de la información evalúan el cumplimiento periódicamente mediante una combinación de pruebas manuales y entrevistas.
+
+  Aunque el cumplimiento total es siempre el objetivo final, incluya el seguimiento de acciones de remediación y actualizaciones periódicas en el programa. Revise periódicamente las actividades de remediación de cumplimiento para verificar que los equipos avancen adecuadamente y que las estrategias de remediación sean efectivas para lograr el cumplimiento. Para mejorar aún más el proceso, desarrolle una serie de informes estándar y cuadros de mando de cumplimiento. Estos ayudan a los equipos individuales a comprender el estado actual del cumplimiento y permiten a la organización gestionar la asistencia para remediar las brechas de cumplimiento de manera más efectiva.
+
+  Revise las brechas de cumplimiento que requieren gastos significativos o desarrollo con los expertos en la materia y compárelas con el costo de reducir la funcionalidad de la aplicación, minimizar el alcance o eliminar el requisito de cumplimiento. Las brechas de cumplimiento a largo plazo requieren aprobación de la dirección y una aceptación formal del riesgo de cumplimiento, de modo que reciban la atención y el escrutinio adecuados de la dirección de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

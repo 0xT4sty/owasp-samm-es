@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 7fb68bc660774b9080963c17761529a2
+
+#Link to the practice level that this activity belongs to
+level: f8b6eebc0662477f9286aa4f6068e364
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: ce13df2e0dfb455588bf75135f1a718e
+
+#The title of this activity
+title: Desarrollar un marco de requisitos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Gestión eficiente y efectiva de requisitos de seguridad en tu organización
+
+#A one sentence description of the activity
+shortDescription: Construir un marco de requisitos para que los equipos de producto lo utilicen.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Establecer un marco de requisitos de seguridad para ayudar a los proyectos a elicitar un conjunto de requisitos apropiado y completo para su proyecto. Este marco considera los diferentes tipos de requisitos y las fuentes de requisitos. Debe adaptarse a los hábitos y la cultura organizacional, y proporcionar metodología y orientación efectivas en la elicitación y formación de requisitos.
+
+  El marco ayuda a los equipos de proyecto a aumentar la eficiencia y efectividad de la ingeniería de requisitos. Puede proporcionar una categorización de requisitos comunes y una serie de requisitos reutilizables. Recuerda que, aunque la copia irreflexiva es inefectiva, el hecho de tener requisitos potencialmente relevantes para razonar sobre ellos suele ser productivo.
+
+  El marco también proporciona orientación clara sobre la calidad de los requisitos y formaliza cómo describirlos. Para historias de usuario, por ejemplo, la orientación concreta puede explicar qué describir en la definición de hecho, definición de listo, descripción de la historia y criterios de aceptación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Incident Response, Level 3
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 390bec725b8344a289d5386026925947
+
+#Link to the practice level that this activity belongs to
+level: 6fe1973911bf4e54b018da10a5aa80a1
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: f692ee8f87c1499681490cc1647c0df4
+
+#The title of this activity
+title: Establecer un equipo de respuesta ante incidentes
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Respuesta eficiente ante incidentes independiente del tiempo, ubicación o tipo de incidente
+
+#A one sentence description of the activity
+shortDescription: Emplear un equipo dedicado y bien capacitado de respuesta ante incidentes.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Establecer un equipo dedicado de respuesta ante incidentes, continuamente disponible y responsable de la mejora continua de procesos con ayuda de RCA regulares. Para organizaciones distribuidas, definir y documentar reglas logísticas para todas las ubicaciones relevantes si es apropiado.
+
+  Documentar procedimientos detallados de respuesta ante incidentes y mantenerlos actualizados. Automatizar procedimientos cuando sea apropiado. Mantener todos los recursos necesarios para estos procedimientos (p. ej., infraestructura de comunicación separada o ubicación externa confiable) listos para usar. Detectar y corregir oportunamente la indisponibilidad de estos recursos.
+
+  Realizar ejercicios de incidentes y emergencias regularmente. Utilizar los resultados para la mejora de procesos.
+
+  Definir, recopilar, evaluar y actuar sobre métricas del proceso de respuesta ante incidentes, incluida su mejora continua.
+
+##The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

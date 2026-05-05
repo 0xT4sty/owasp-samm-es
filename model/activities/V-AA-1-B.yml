@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: b7487370a07543cbb02ddb60c055d92f
+
+#Link to the practice level that this activity belongs to
+level: 39bc5d271fae4ea8ba53db7de7b2712c
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 3ae763a70854421984dfa70980e1bf68
+
+#The title of this activity
+title: Evaluar la arquitectura frente a amenazas típicas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Garantía de que la arquitectura protege frente a amenazas típicas de seguridad.
+
+#A one sentence description of the activity
+shortDescription: Revisión ad-hoc de la arquitectura para identificar amenazas de seguridad sin mitigar.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Revisar la arquitectura frente a amenazas típicas de seguridad. El personal técnico con conocimientos de seguridad realiza este análisis con aportaciones de arquitectos, desarrolladores, responsables y propietarios del negocio según sea necesario, para garantizar que la arquitectura aborda todas las amenazas comunes que los equipos de desarrollo sin experiencia especializada en seguridad podrían haber pasado por alto.
+
+  Las amenazas típicas en una arquitectura pueden estar relacionadas con suposiciones incorrectas o una dependencia excesiva del aprovisionamiento de mecanismos de seguridad tales como autenticación, autorización, gestión de usuarios y derechos, comunicación segura, protección de datos, gestión de claves y gestión de registros. Las amenazas, por otro lado, también pueden estar relacionadas con limitaciones conocidas o problemas en componentes tecnológicos o marcos de trabajo que forman parte de la solución y para los cuales no se ha implementado una mitigación suficiente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8a870a9b26724b4ba0dff177028b474a
+
+#Link to the practice level that this activity belongs to
+level: 02e602c451d548e8a95433a46fe6b9d8
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 281369f491da4d4c84b0729e344e2c93
+
+#The title of this activity
+title: Aplicar una línea de base de seguridad durante la compilación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Garantía de que el software compilado cumple con una línea de base de seguridad
+
+shortDescription: Define comprobaciones de seguridad obligatorias en el proceso de compilación y asegúrate de que la compilación de artefactos no conformes falla.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Define comprobaciones de seguridad adecuadas para ejecutarse durante el proceso de compilación, así como criterios mínimos para que la compilación sea exitosa — estos pueden variar según los perfiles de riesgo de distintas aplicaciones. Incluye las comprobaciones de seguridad respectivas en la compilación y aplica la interrupción del proceso de compilación si los criterios predefinidos no se cumplen. Activa advertencias para problemas por debajo del umbral e incorpóralas en un sistema centralizado para realizar un seguimiento y tomar medidas. Si es apropiado, implementa un mecanismo de excepción para eludir este comportamiento si el riesgo de una vulnerabilidad específica ha sido aceptado o mitigado. Sin embargo, asegúrate de que estos casos sean explícitamente aprobados primero e incorpora su registro junto con una justificación.
+
+  Si las limitaciones técnicas impiden que la organización interrumpa automáticamente la compilación, asegura el mismo efecto mediante otras medidas, como una política clara y auditoría regular.
+
+  Gestiona la firma de código en un servidor centralizado independiente que no exponga el certificado al sistema que ejecuta la compilación. Cuando sea posible, utiliza un método determinista que genere artefactos reproducibles byte por byte.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Desarrollador
+- Ingeniero de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

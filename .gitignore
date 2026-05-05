@@ -1,0 +1,7 @@
+progress/
+.claude/settings.local.json
+GRAPH_REPORT.md
+.env
+.venv/
+source/
+.translation_cache.json

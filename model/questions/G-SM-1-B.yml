@@ -1,0 +1,26 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 0082a76b1a3744d9ab0443bd2168e13d
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: 608f87d59da44e589f0090790675ed23
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 6aa85d5f3c03428aa064447fa50fa66b
+
+#One-sentence description of the criterium
+text: ¿Utilizas un conjunto de métricas para medir la efectividad y eficiencia del programa de seguridad de aplicaciones en todas las aplicaciones?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Documentas cada métrica, incluyendo una descripción de las fuentes, cobertura de medición y orientación sobre cómo utilizarla para explicar tendencias de seguridad de aplicaciones
+- Las métricas incluyen medidas de esfuerzo, resultados y categorías de medición del entorno
+- La mayoría de las métricas se miden frecuentemente, son fáciles o económicas de recopilar y se expresan como un número cardinal o un porcentaje
+- Los equipos de seguridad de aplicaciones y desarrollo publican las métricas
+type: Question

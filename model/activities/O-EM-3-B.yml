@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Patching and Updating, Level 3
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 1a7ad26d9e48411e95a63be79e1b90ea
+
+#Link to the practice level that this activity belongs to
+level: 1cb6e197ca8245eca65b0ecbdd784720
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: a573c126b3e345fba9d1d94c8158cf60
+
+#The title of this activity
+title: Aplicar la gestión oportuna de parches
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Vista clara del estado de parches de componentes para evitar incumplimientos normativos
+
+#A one sentence description of the activity
+shortDescription: Supervisar activamente el estado de actualizaciones y gestionar los parches faltantes como defectos de seguridad. Obtener de forma proactiva información sobre vulnerabilidades y actualizaciones de componentes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar y utilizar cuadros de mando de gestión e informes para supervisar el cumplimiento de los procesos de aplicación de parches y los acuerdos de nivel de servicio en toda la cartera. Garantizar que los procesos de gestión de dependencias y empaquetamiento de aplicaciones puedan soportar la aplicación de parches a nivel de componente en cualquier momento, para cumplir con los acuerdos de nivel de servicio requeridos.
+
+  Tratar las actualizaciones perdidas como defectos de producto relacionados con la seguridad, y gestionar su triaje y corrección de acuerdo con su práctica de gestión de defectos establecida.
+
+  No confíe únicamente en notificaciones rutinarias de los proveedores de componentes para conocer las vulnerabilidades y los parches asociados. Supervise una variedad de fuentes de inteligencia de amenazas externas para conocer las vulnerabilidades de día cero; gestione aquellas que afecten a sus aplicaciones como problemas de gestión de riesgos.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

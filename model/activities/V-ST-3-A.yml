@@ -1,0 +1,52 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 102fdab651834273abd67a3ec27aab05
+
+#Link to the practice level that this activity belongs to
+level: eac3184f8e2343b8b29047d023376da5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 4f6a06796d0840debcc775ea1af65679
+
+#The title of this activity
+title: Integrar herramientas de pruebas de seguridad en la canalización de entrega
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Identificación automática de vulnerabilidades identificables en las fases más tempranas posibles
+
+#A one sentence description of the activity
+shortDescription: Integrar pruebas de seguridad automatizadas en el proceso de construcción e implementación.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Los proyectos de la organización ejecutan rutinariamente pruebas de seguridad automatizadas y revisan los resultados durante el desarrollo. Configure las herramientas de pruebas de seguridad para que se ejecuten automáticamente como parte del proceso de construcción e implementación, lo que permite escalarlas con bajo consumo de recursos. Inspeccione los hallazgos conforme se produzcan.
+
+  Realizar pruebas de seguridad en fases tempranas como los requisitos o el diseño puede resultar beneficioso. Aunque se utiliza tradicionalmente para casos de prueba funcionales, este enfoque de desarrollo dirigido por pruebas implica identificar y ejecutar casos de prueba de seguridad relevantes al principio del ciclo de desarrollo. Con la ejecución automática de casos de prueba de seguridad, los proyectos entran en la fase de implementación con un número de pruebas fallidas para la funcionalidad inexistente. La implementación se completa cuando todas las pruebas pasan. Esto proporciona un objetivo claro y explícito a los desarrolladores al principio del ciclo de desarrollo, reduciendo el riesgo de retrasos en el lanzamiento debido a preocupaciones de seguridad o la aceptación forzada de riesgo para cumplir los plazos del proyecto.
+
+  Haga visible los resultados de las pruebas de seguridad automatizadas y manuales mediante cuadros de mando, y preséntelos rutinariamente a la dirección y a los interesados empresariales (por ejemplo, antes de cada lanzamiento) para su revisión. Si hay hallazgos no abordados que permanecen como riesgos aceptados para el lanzamiento, los interesados y los responsables de desarrollo trabajan conjuntamente para establecer un plazo concreto para abordarlos. Revise y mejore continuamente la calidad de las pruebas de seguridad.
+
+  Considere e implemente herramientas de correlación de pruebas de seguridad para automatizar la correspondencia y fusión de resultados de pruebas procedentes de escáneres dinámicos, estáticos e interactivos de aplicaciones en un único cuadro de mando centralizado, proporcionando aportaciones directas hacia la Gestión de Defectos. Difunda el conocimiento de las pruebas de seguridad creadas y los resultados en todo el equipo de desarrollo para mejorar el conocimiento y la conciencia de seguridad dentro de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

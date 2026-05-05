@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 0e2c4c5620e24d7d8e979020ca414182
+
+#Link to the practice level that this activity belongs to
+level: 38f3a2f7633c42b98eb160f36a2c0a7b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: ebd3782abc4343509981c52192904a42
+
+#The title of this activity
+title: Identificar campeones de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Incorporación básica de la seguridad en la organización de desarrollo
+
+#A one sentence description of the activity
+shortDescription: Identificar un «Campeón de Seguridad» dentro de cada equipo de desarrollo.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Implementar un programa en el que cada equipo de desarrollo de software cuente con un miembro considerado «Campeón de Seguridad» que actúe como enlace entre Seguridad de la Información y los desarrolladores. Dependiendo del tamaño y la estructura del equipo, el «Campeón de Seguridad» puede ser un desarrollador de software, un probador o un gestor de producto. El «Campeón de Seguridad» dispone de un número determinado de horas por semana para actividades relacionadas con Seguridad de la Información. Participan en sesiones informativas periódicas para aumentar la conciencia y la experiencia en diferentes disciplinas de seguridad. Los «Campeones de Seguridad» reciben formación adicional para desarrollar estos roles como expertos en materia de Seguridad del Software. Es posible que sea necesario personalizar la forma en que se crean y apoyan los «Campeones de Seguridad» por razones culturales.
+
+  Los objetivos de este puesto son aumentar la efectividad y eficiencia de la seguridad y cumplimiento de aplicaciones, así como fortalecer la relación entre varios equipos y Seguridad de la Información. Para lograr estos objetivos, los «Campeones de Seguridad» asisten en la investigación, verificación y priorización de defectos de software relacionados con la seguridad y el cumplimiento normativo. Participan en todas las Evaluaciones de Riesgos, Evaluaciones de Amenazas y Revisiones de Arquitectura para ayudar a identificar oportunidades de remediar defectos de seguridad mediante la creación de una arquitectura de aplicación más resiliente y la reducción de la superficie de ataque.
+
+  Además de asistir a Seguridad de la Información, los «Campeones de Seguridad» realizan revisiones periódicas de todos los problemas relacionados con la seguridad del proyecto para que el equipo sea consciente de los problemas y de los esfuerzos de remediación actuales y futuros. Estas revisiones se aprovechan para ayudar a encontrar soluciones a problemas más complejos mediante la participación de todo el equipo de desarrollo.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

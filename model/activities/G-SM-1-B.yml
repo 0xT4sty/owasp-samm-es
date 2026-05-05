@@ -1,0 +1,58 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f1cac3c2e724823b3b48a7e797520b4
+
+#Link to the practice level that this activity belongs to
+level: 4e54705272fa4f1f9977b1f9011f585d
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 0082a76b1a3744d9ab0443bd2168e13d
+
+#The title of this activity
+title: Definir métricas básicas de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Información básica sobre la efectividad y eficiencia de su programa de AppSec
+
+#A one sentence description of the activity
+shortDescription: Definir métricas que proporcionen información sobre la efectividad y eficiencia del Programa de Seguridad de Aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Definir y documentar métricas para evaluar la efectividad y eficiencia del programa de seguridad de aplicaciones. De esta forma, las mejoras son medibles y puede utilizarlas para asegurar futuro apoyo y financiación del programa. Considerando la naturaleza dinámica de la mayoría de los entornos de desarrollo, las métricas deben consistir en mediciones en las siguientes categorías
+
+  * Las métricas de `Esfuerzo` miden el esfuerzo dedicado a la seguridad. Por ejemplo, horas de formación, tiempo dedicado a realizar revisiones de código y número de aplicaciones analizadas en busca de vulnerabilidades.
+  * Las métricas de `Resultado` miden los resultados de los esfuerzos de seguridad. Los ejemplos incluyen el número de parches pendientes con defectos de seguridad y el número de incidentes de seguridad que involucran vulnerabilidades de aplicaciones.
+  * Las métricas de `Entorno` miden el entorno donde tienen lugar los esfuerzos de seguridad. Los ejemplos incluyen el número de aplicaciones o líneas de código como medida de dificultad o complejidad.
+
+  Cada métrica por sí sola es útil para un propósito específico, pero una combinación de dos o tres métricas en conjunto ayuda a explicar picos en las tendencias de métricas. Por ejemplo, un pico en el número total de vulnerabilidades puede ser causado por la incorporación de varias aplicaciones nuevas en la organización que no han sido previamente expuestas a los mecanismos de seguridad de aplicaciones implementados. Alternativamente, un aumento en las métricas del entorno sin un aumento correspondiente en el esfuerzo o el resultado podría ser un indicador de un programa de seguridad maduro y eficiente.
+
+  Al identificar métricas, siempre se recomienda ceñirse a las métricas que cumplan varios criterios
+
+  * Medidas de forma consistente
+  * Poco costosas de recopilar
+  * Expresadas como un número cardinal o un porcentaje
+  * Expresadas como una unidad de medida
+
+  Documentar las métricas e incluir descripciones de los métodos mejor y más eficiente para recopilar datos, así como métodos recomendados para combinar medidas individuales en métricas significativas. Por ejemplo, un número de aplicaciones y un número total de defectos en todas las aplicaciones puede que no sean útiles por sí solos, pero cuando se combinan como el número de defectos de alta gravedad pendientes por aplicación, proporcionan una métrica más accionable.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

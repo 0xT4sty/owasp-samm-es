@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: cd80066899014962a37af7ab34c83003
+
+#This question uses Answer Set K
+answerSet: 14ad9a12e44f4079abc610010292f35e
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 8176c4588bdd4e979e3c82566450696a
+
+#Text of the question presented to the user
+text: ¿Revisa y actualiza regularmente el catálogo de datos y sus políticas y procedimientos de protección de datos?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criteria
+quality:
+- Dispone de supervisión automatizada para detectar intentos o violaciones reales de la Política de Protección de Datos
+- Dispone de herramientas para prevención de pérdida de datos, control de acceso y seguimiento, o detección de comportamientos anómalos
+- Realiza auditorías periódicas del funcionamiento de los mecanismos automatizados, incluidas copias de seguridad y eliminación de registros
+type: Question

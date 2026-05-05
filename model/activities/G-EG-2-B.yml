@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 0e2c4c5620e24d7d8e979020ca414182
+
+#Link to the practice level that this activity belongs to
+level: e8de5ea176cc455bba89f0e2d1ea1f16
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d61764610f8741de894c1751f5c041ae
+
+#The title of this activity
+title: Implementar centros de excelencia
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Prácticas de seguridad específicas adaptadas a la organización
+
+#A one sentence description of the activity
+shortDescription: Desarrollar un centro de excelencia de software seguro que promueva liderazgo intelectual entre desarrolladores y arquitectos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  La organización implementa un Centro formal de Excelencia de Software Seguro, con arquitectos y desarrolladores senior que representan las diferentes unidades de negocio y pilas tecnológicas. El equipo dispone de una carta oficial y define estándares y mejores prácticas para mejorar las prácticas de desarrollo de software. El objetivo es mitigar la manera en que la velocidad del cambio en tecnología, lenguajes de programación y marcos y librerías de desarrollo hace que sea difícil para los profesionales de Seguridad de la Información estar completamente informados de todos los matices técnicos que impactan la seguridad. Incluso los desarrolladores a menudo luchan por mantenerse al día con todos los cambios y nuevas herramientas destinadas a hacer el desarrollo de software más rápido, mejor y más seguro.
+
+  Esto asegura que todos los esfuerzos de programación actuales sigan las mejores prácticas de la industria y que los estándares de desarrollo e implementación de la organización incluyan todas las configuraciones críticas. Ayuda a identificar, entrenar y apoyar a "Campeones de Producto", responsables de asistir a diferentes equipos en la implementación de herramientas que automaticen, optimicen o mejoren varios aspectos del SDLC. Identifica equipos de desarrollo con mayores niveles de madurez dentro de su SDLC y las prácticas y herramientas que permiten estos logros, con el objetivo de replicarlos a otros equipos.
+
+  El grupo proporciona experiencia temática, ayudando a los equipos de seguridad de la información a evaluar herramientas y soluciones para mejorar la seguridad de aplicaciones, asegurando que estas herramientas no solo sean útiles sino también compatibles con la manera en que diferentes equipos desarrollan aplicaciones. Los equipos que buscan realizar cambios arquitectónicos significativos en su software consultan con este grupo para evitar impactar negativamente el SDLC o los controles de seguridad establecidos.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,36 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: 88c296acaae841a2b2fc5314bff44cb4
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: f9269aebfe2c4d5b9293ba42a40a93ac
+
+#Official name of this practice
+name: Evaluación de Amenazas
+
+#Abbreviation of this practice
+shortName: TA
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se centra en identificar amenazas potenciales en aplicaciones.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Evaluación de Amenazas (EA) se centra en identificar y comprender los riesgos a nivel de proyecto basándose en la funcionalidad del software en desarrollo y las características del entorno de ejecución. A partir de los detalles sobre amenazas y probables ataques contra cada proyecto, la organización en su conjunto funciona de manera más efectiva mediante mejores decisiones sobre la priorización de iniciativas de seguridad. Además, las decisiones sobre aceptación de riesgos son más informadas y, por lo tanto, mejor alineadas con el negocio.
+
+  Al comenzar con modelos de amenazas simples y construir perfiles de riesgo de aplicación, una organización mejora con el tiempo. En última instancia, una organización sofisticada mantendría esta información de manera que esté estrechamente acoplada a los factores compensatorios y los riesgos que atraviesan desde entidades externas. Esto proporciona una comprensión más amplia de los posibles impactos posteriores de problemas de seguridad, compensaciones o defectos, mientras se mantiene una vigilancia cercana del desempeño actual de la organización contra amenazas conocidas.
+
+#The relative order of this practice in the business function
+order: 1
+
+#Who's the "owner" of this practice
+assignee: John Ellingsworth
+
+#Indication of progress to keep track of overall status
+progress: 50
+
+#Type Classification of the Document
+type: Practice

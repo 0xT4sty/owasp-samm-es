@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 253b012094cf4e0988e08fd22609227d
+
+#Link to the practice level that this activity belongs to
+level: a11b78917dec4cfdad983cf6d1d17b61
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 27bb61f3c6344359b021caeaef5ab07e
+
+#The title of this activity
+title: Adherir a los principios básicos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Principios básicos de seguridad disponibles para los equipos de producto
+
+#A one sentence description of the activity
+shortDescription: Los equipos reciben formación sobre el uso de principios básicos de seguridad durante el diseño.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Durante el diseño, el personal técnico del equipo de producto utiliza una lista de comprobación breve de principios de seguridad. Típicamente, los principios de seguridad incluyen defensa en profundidad, aseguración del eslabón más débil, uso de valores predeterminados seguros, simplicidad en el diseño de funcionalidades de seguridad, fallos seguros, equilibrio entre seguridad y usabilidad, ejecución con privilegios mínimos, evitar la seguridad por oscuridad, etc.
+
+  Para las interfaces perimetrales, el equipo considera cada principio en el contexto del sistema global e identifica funcionalidades que pueden añadirse para reforzar la seguridad en cada una de estas interfaces. Limítese a las que solo requieran poco esfuerzo adicional más allá del costo normal de implementación de requisitos funcionales. Documente cualquier elemento de mayor envergadura y planifique su inclusión en futuras versiones.
+
+  Capacite a cada equipo de producto en concienciación de seguridad antes de este proceso e incorpore personal con mayor experiencia en seguridad para ayudar en la toma de decisiones de diseño.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

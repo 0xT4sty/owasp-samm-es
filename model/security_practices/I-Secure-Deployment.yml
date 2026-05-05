@@ -1,0 +1,34 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: 8aa8154b83434e73b3ca8c0e9b654417
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 40d7879025144dbbbf34ba8ea82f060d
+
+#Official name of this practice
+name: Despliegue Seguro
+
+#Abbreviation of this practice
+shortName: SD
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se enfoca en aumentar la seguridad de los despliegues de software al entorno de producción y los secretos de soporte.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  Una de las etapas finales en la entrega de software seguro es garantizar que la seguridad e integridad de las aplicaciones desarrolladas no se vean comprometidas durante el despliegue. La práctica de Despliegue Seguro (DS) se enfoca en esto. Con este fin, el primer flujo de la práctica se centra en eliminar errores manuales automatizando el proceso de despliegue tanto como sea posible, y subordinando su éxito a los resultados de verificaciones de seguridad integradas. También fomenta la Separación de Funciones al asignar responsables del despliegue adecuadamente capacitados que no sean desarrolladores.
+
+  El segundo flujo va más allá de la mecánica del despliegue y se enfoca en proteger la privacidad e integridad de datos sensibles, como contraseñas, tokens y otros secretos, necesarios para que las aplicaciones operen en entornos de producción. En su forma más simple, los secretos de producción adecuados se trasladan desde repositorios y archivos de configuración a bóvedas digitales gestionadas adecuadamente. En formas más avanzadas, los secretos se generan dinámicamente en el momento del despliegue y procesos rutinarios detectan y mitigan la presencia de cualquier secreto desprotegido en el entorno.
+#The relative order of this practice in the business function
+order: 2
+
+#Who's the "owner" of this practice
+assignee: Daniel Kefer
+
+#Indication of progress to keep track of overall status
+progress: 50
+#Type Classification of the Document
+type: Practice

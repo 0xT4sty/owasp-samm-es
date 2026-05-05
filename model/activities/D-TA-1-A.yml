@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 17c90203f8354c3594eea22759e375a9
+
+#Link to the practice level that this activity belongs to
+level: a3d4045d5c0c4bd4a875784759539f0c
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: c6da6525773644d0a18b3a927caf6dd2
+
+#The title of this activity
+title: Realizar evaluaciones de riesgo de aplicaciones
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Capacidad para clasificar aplicaciones según su riesgo
+
+#A one sentence description of the activity
+shortDescription: Se realiza una evaluación básica del riesgo de la aplicación para comprender la probabilidad e impacto de un ataque.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Utilizar un método simple para evaluar el riesgo de la aplicación por cada aplicación, estimando el impacto comercial potencial que supone para la organización en caso de un ataque. Para lograr esto, evalúe el impacto de una brecha en la confidencialidad, integridad y disponibilidad de los datos o servicios. Considere utilizar un conjunto de 5-10 preguntas para comprender las características importantes de la aplicación, tales como si la aplicación procesa datos financieros, si es accesible desde internet, o si implica datos relacionados con la privacidad. El perfil de riesgo de la aplicación le indica si estos factores son aplicables y si podrían impactar significativamente en la organización.
+
+  Seguidamente, utilice un esquema para clasificar las aplicaciones según este riesgo. Un esquema simple y cualitativo (p. ej. alto/medio/bajo) que traduzca estas características en un valor suele ser efectivo. Es importante utilizar estos valores para representar y comparar el riesgo de diferentes aplicaciones entre sí. Las organizaciones maduras impulsadas por el riesgo podrían hacer uso de esquemas de riesgo más cuantitativos. No invente un nuevo esquema de riesgo si su organización ya dispone de uno que funciona bien.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

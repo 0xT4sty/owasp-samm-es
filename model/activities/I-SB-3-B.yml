@@ -1,0 +1,53 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f7b501627954c6cb03342196b2065a7
+
+#Link to the practice level that this activity belongs to
+level: 02e602c451d548e8a95433a46fe6b9d8
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d09a731835304ea8aeb4c21565e45c4b
+
+#The title of this activity
+title: Probar dependencias de la aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Gestión de problemas de seguridad en dependencias comparable a la de tu propio código
+
+#A one sentence description of the activity
+shortDescription: Analizar las dependencias utilizadas en busca de problemas de seguridad de manera comparable a la de tu propio código.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Mantener una lista blanca de dependencias y versiones aprobadas, y garantizar que el proceso de compilación falle ante la presencia de una dependencia no incluida en la lista. Implementar un proceso de autorización para gestionar excepciones a esta regla si es pertinente.
+
+  Realizar actividades de verificación de seguridad contra las dependencias de la lista blanca de manera comparable a la de las aplicaciones objetivo (especialmente utilizando SAST y analizando dependencias transitivas). Asegurar que estas comprobaciones también tengan como objetivo identificar posibles puertas traseras o elementos ocultos en las dependencias. Establecer procesos de divulgación de vulnerabilidades con los autores de las dependencias, incluidos acuerdos de nivel de servicio (SLA) para la corrección de problemas. En caso de que no sea realista aplicar SLA (por ejemplo, con vulnerabilidades de código abierto), asegurar que se esperan los casos más probables y que puedes implementar medidas compensatorias de manera oportuna. Implementar pruebas de regresión para las correcciones de los problemas identificados.
+
+  Rastrear todos los problemas identificados y su estado utilizando tu sistema de seguimiento de defectos. Integrar tu canalización de compilación con este sistema para permitir que la compilación falle siempre que las dependencias incluidas contengan problemas por encima de un nivel de criticidad definido.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Ingeniero de Seguridad
+- Arquitecto
+- Desarrollador
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 921ff24f0b9f4df9a5129aa2f8a4a570   #V-ST-1-A
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

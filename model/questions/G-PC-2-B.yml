@@ -1,0 +1,24 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 38932fe4024e4ec89646a82e0b4e651e
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f5042ff6c8d44068a9ac3e1bd8349760
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 84d5a7f8d9e647db95288329f64fc41d
+
+#One-sentence description of the criterium
+text: ¿Dispones de un conjunto estándar de requisitos de seguridad y procedimientos de verificación que abordan las obligaciones de cumplimiento externo de la organización?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Mapeas cada obligación de cumplimiento externo a un conjunto bien definido de requisitos de aplicación
+- Defines procedimientos de verificación, incluidas pruebas automatizadas, para verificar el cumplimiento de los requisitos relacionados con el cumplimiento normativo
+type: Question

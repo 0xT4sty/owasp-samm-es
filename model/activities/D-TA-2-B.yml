@@ -1,0 +1,55 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+
+stream: ed5a9c3dd7884c88918a45dc9d231c5d
+
+#Link to the practice level that this activity belongs to
+level: e5b6dc4f907c4986b8ba7923303cd665
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 649b693315234a94928e42f3e308deac
+
+#The title of this activity
+
+title: Estandarizar y escalar la evaluación de amenazas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Expectativas claras sobre la calidad de las actividades de evaluación de amenazas
+
+#A one sentence description of the activity
+shortDescription: Estandarizar la formación, procesos y herramientas de evaluación de amenazas para escalarlas en toda la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Utiliza una metodología estandarizada de evaluación de amenazas para tu organización y alineola según los niveles de riesgo de tus aplicaciones. Considera formas de respaldar la escalabilidad de la evaluación de amenazas en toda la organización.
+
+  Capacita a tus arquitectos, campeones de seguridad y otros interesados sobre cómo realizar evaluaciones de amenazas prácticas. La evaluación de amenazas requiere comprensión, manuales y plantillas claros, ejemplos específicos de la organización y experiencia, lo cual es difícil de automatizar.
+
+  Tu metodología de evaluación de amenazas incluye al menos diagramas, identificación de amenazas, mitigaciones de defectos de diseño y cómo validar tus artefactos de evaluación de amenazas. Tu diagrama de evaluación de amenazas permite una comprensión detallada del entorno y la mecánica de la aplicación. Descubres amenazas a tu aplicación mediante listas de verificación, como STRIDE u otras amenazas más específicas de la organización. Para los defectos de diseño identificados (clasificados según el riesgo para tu organización), añades controles mitigadores para apoyar a los interesados en la gestión de amenazas particulares. Define qué desencadena la actualización de una evaluación de amenazas, por ejemplo, un cambio de tecnología o el despliegue de una aplicación en un nuevo entorno.
+
+  Transfiere los resultados de la evaluación de amenazas al proceso de gestión de defectos para un seguimiento adecuado. Captura los artefactos de evaluación de amenazas con las herramientas utilizadas por tus equipos de aplicación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

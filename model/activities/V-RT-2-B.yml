@@ -1,0 +1,48 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 27a14a265c864eb790781cd1e2bf843b
+
+#Link to the practice level that this activity belongs to
+level: 3e6e9a2b696e48018830b44fa96f98b5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: fd4d1ac720374b13a25ab1381045b731
+
+#The title of this activity
+title: Definir y ejecutar casos de abuso de seguridad a partir de requisitos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección de fallos en la lógica empresarial de la aplicación
+
+#A one sentence description of the activity
+shortDescription: Crear y probar casos de abuso y pruebas de fallos de lógica empresarial.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Los casos de mal uso y abuso describen escenarios de uso no intencionado y malicioso de la aplicación, describiendo cómo un atacante podría hacerlo. Crear casos de mal uso y abuso para explotar las debilidades de los controles en características del software con el fin de atacar una aplicación. Utilizar modelos de casos de abuso para una aplicación como base para la identificación de pruebas de seguridad concretas que exploten directa o indirectamente los escenarios de abuso.
+
+  El abuso de funcionalidad, a veces denominado "ataque de lógica empresarial", depende del diseño e implementación de las funciones y características de la aplicación. Un ejemplo es utilizar un flujo de restablecimiento de contraseña para enumerar cuentas. Como parte de las pruebas de lógica empresarial, identificar las reglas de negocio importantes para la aplicación y convertirlas en experimentos para verificar si la aplicación cumple correctamente la regla de negocio. Por ejemplo, en una aplicación de negociación de valores, ¿se permite al atacante iniciar una operación al principio del día y fijar un precio, mantener la transacción abierta hasta el final del día, y luego completar la venta si el precio de la acción ha subido o cancelarla si el precio ha bajado?
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

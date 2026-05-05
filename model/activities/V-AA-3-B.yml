@@ -1,0 +1,46 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: b7487370a07543cbb02ddb60c055d92f
+
+#Link to the practice level that this activity belongs to
+level: 83ea8aaab3384b41b785107613ee4d86
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: a11da5bb4d3c475d9e9c53b104032e65
+
+#The title of this activity
+title: Retroalimentar los resultados de revisión para mejorar arquitecturas de referencia
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Mejora continua de la arquitectura empresarial basada en revisiones de arquitectura
+
+#A one sentence description of the activity
+shortDescription: Retroalimentar los resultados de la revisión de arquitectura en la arquitectura empresarial, principios de diseño organizacional y patrones, soluciones de seguridad y arquitecturas de referencia.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Como organización, puede mejorar aún más su postura de seguridad del software comprendiendo qué amenazas permanecen sin abordar en las arquitecturas de software y adaptando sus tácticas para evitar esto. Formalizar un proceso para utilizar los hallazgos recurrentes de arquitectura como desencadenante para identificar las causas de las brechas en la evaluación de seguridad y abordarlas. Retroalimentar los hallazgos en la fase de Diseño creando o actualizando las arquitecturas de referencia relevantes, soluciones de seguridad existentes o principios de diseño y patrones organizacionales.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- aa962032982a4d53bd34cd8771558df1   #D-SA-3-A
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 60d7a0a61dd142d5a87009bc5b93df56
+
+#This question uses Answer Set E
+answerSet: d096060a4d864133afcbdd1397b95827
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: f9c5a8649ddf4168b6f62d0018a32704
+
+#Text of the question presented to the user
+text: ¿Sigues un proceso establecido para eliminar todos los recursos asociados como parte del desmantelamiento de sistemas, aplicaciones, dependencias de aplicaciones o servicios no utilizados?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criteria
+quality:
+- Documentas el estado del soporte para todas las versiones lanzadas de tus productos en una ubicación accesible
+- El proceso incluye la sustitución o actualización de aplicaciones de terceros o dependencias de aplicaciones que han alcanzado el fin de vida
+- Los entornos operacionales no contienen cuentas huérfanas, reglas de firewall u otros artefactos de configuración
+type: Question

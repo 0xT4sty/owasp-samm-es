@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Decom/Legacy, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a0d2ec4c6daa43369c07644b8745a7bd
+
+#Link to the practice level that this activity belongs to
+level: d0a99f3db27e48aa9b2d6b58a9040f49
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 1a398709b9d3407dbf9db7eeff6e916c
+
+#The title of this activity
+title: Identificar aplicaciones no utilizadas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Identificación de activos o componentes de software no utilizados
+
+#A one sentence description of the activity
+shortDescription: Dar de baja las aplicaciones y servicios no utilizados según se identifiquen. Gestionar las actualizaciones y migraciones de clientes de forma individual.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Identificar aplicaciones no utilizadas de forma ocasional, bien por observación casual o realizando revisiones periódicas. Cuando se identifiquen aplicaciones no utilizadas, procesar esos hallazgos para acciones posteriores. Si ha establecido un proceso formal para dar de baja aplicaciones no utilizadas, asegúrese de que los equipos lo conocen y lo utilizan.
+
+  Gestionar la migración de clientes/usuarios desde versiones antiguas de sus productos para cada producto y grupo de clientes/usuarios. Cuando ningún grupo de clientes/usuarios utiliza una versión de producto, interrumpir el soporte para esa versión. Sin embargo, en este nivel de madurez puede tener un gran número de versiones de producto en uso activo en toda la base de clientes/usuarios, lo que requiere un esfuerzo significativo del desarrollador para aplicar retroactivamente correcciones de productos.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

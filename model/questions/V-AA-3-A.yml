@@ -1,0 +1,26 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 9d0433c5133c4a4c9c16ae84abe9a235
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: ba213b2d5fc844a386010ca53cf87fb8
+
+#One-sentence description of the criterium
+text: ¿Realizas revisiones periódicas de la efectividad de los controles de seguridad?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Evalúas las capacidades preventivas, detectivas y de respuesta de los controles de seguridad
+- Evalúas la alineación con la estrategia, el soporte adecuado y la escalabilidad de los controles de seguridad
+- Evalúas la efectividad al menos anualmente
+- Registras los deficiencias identificadas como defectos
+type: Question

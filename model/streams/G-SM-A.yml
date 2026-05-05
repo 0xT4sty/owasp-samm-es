@@ -1,0 +1,22 @@
+# ===========================================================
+# OWASP SAMM2 Activity Stream template/sample
+# ===========================================================
+#Link to the security practice that this stream belongs to
+practice: 32b3bdd85d3a4d53827960004f9d1c7e
+
+#Unique identifier to refer to this stream
+id: 94bb47791e3d462cbf5f71ebb1a1327a
+
+#Official stream name
+name: Crear y Promover
+
+#Stream letter, A or B
+letter: A
+
+#Multi-paragraph explanation of the stream
+description: Este stream trata sobre la creación y promoción de una hoja de ruta de seguridad de aplicaciones para establecer los objetivos de la empresa en este tema y aumentar la alineación entre las partes interesadas.
+
+#Relative order of the stream within the security stream  (A=1 ; B=2)
+order: 1
+#Type Classification of the Document
+type: Stream

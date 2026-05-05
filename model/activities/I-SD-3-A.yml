@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9ec70d6f7ddb4cb6b37928f9994c6049
+
+#Link to the practice level that this activity belongs to
+level: fc5eb251c6ee4f3db04eb01b62d380ba
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 05a3e75c6c654ae58a115cbf4295662b
+
+#The title of this activity
+title: Verificar la integridad de los artefactos de despliegue
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Integridad garantizada de los artefactos desplegados en producción
+
+#A one sentence description of the activity
+shortDescription: Verificar automáticamente la integridad de todo el software desplegado, independientemente de si ha sido desarrollado internamente o por terceros.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Aproveche la firma de binarios en tiempo de compilación e incluya la verificación automática de la integridad del software desplegado verificando sus firmas con respecto a certificados de confianza. Esto puede incluir binarios desarrollados y compilados internamente, así como artefactos de terceros. No despliegue artefactos cuyas firmas no puedan verificarse, incluyendo aquellos con certificados inválidos o caducados.
+
+  Si la lista de certificados de confianza incluye desarrolladores de terceros, verifíquelos periódicamente y manténgalos alineados con la gobernanza más amplia de la organización respecto a proveedores de terceros de confianza.
+
+  Apruebe manualmente el despliegue al menos una vez durante un despliegue automatizado. Siempre que una verificación humana sea significativamente más precisa que una automatizada durante el proceso de despliegue, opte por esta opción.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Ingeniero de Seguridad
+- Administrador
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- bf536a9305134a769adbd414652054ee   #I-SB-1-A
+
+#Type Classification of the Document
+type: Activity

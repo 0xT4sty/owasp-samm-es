@@ -1,0 +1,53 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 253b012094cf4e0988e08fd22609227d
+
+#Link to the practice level that this activity belongs to
+level: 41c8e63716c34f1eaf09b8cad70cfbaf
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 9b6a86278ba14a9098d3d60a9a78d6c5
+
+#The title of this activity
+title: Proporcionar soluciones de seguridad preferidas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Servicios de seguridad reutilizables disponibles para equipos de producto
+
+#A one sentence description of the activity
+shortDescription: Establecer patrones de diseño comunes y soluciones de seguridad para su adopción.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Identificar infraestructuras compartidas o servicios con funcionalidad de seguridad. Estos incluyen típicamente servicios de inicio de sesión único, servicios de control de acceso o derechos, servicios de registro y monitorización o cortafuegos a nivel de aplicación. Recopilar y evaluar sistemas reutilizables para elaborar un listado de tales recursos y categorizarlos según el mecanismo de seguridad que cumplan. Considerar cada recurso en términos de por qué un equipo de producto querría integrarse con él, es decir, los beneficios de usar el recurso compartido.
+
+  Si existen múltiples recursos en cada categoría, seleccionar y estandarizar uno o más servicios compartidos por categoría. Dado que el desarrollo futuro de software dependerá de estos servicios, revisar cada uno minuciosamente para asegurar la comprensión de la postura de seguridad de base. Para cada servicio seleccionado, crear orientación de diseño para que los equipos de producto entiendan cómo integrarse con el sistema. Poner la orientación disponible a través de capacitación, mentoría, directrices y estándares.
+
+  Establecer un conjunto de prácticas recomendadas que representen métodos sólidos de implementación de funcionalidad de seguridad. Puede investigarlas o adquirirlas, y frecuentemente es más efectivo si las personaliza para que sean más específicas a su organización. Los patrones de ejemplo incluyen un subsistema de inicio de sesión único, un modelo de delegación entre capas, un modelo de autorización de separación de funciones, un patrón de registro centralizado, etc.
+
+  Estos patrones pueden originarse a partir de proyectos o aplicaciones específicas, pero asegúrese de compartirlos entre diferentes equipos en toda la organización para una aplicación eficiente y consistente de soluciones de seguridad apropiadas.
+
+  Para aumentar la adopción de estos patrones, vincularlos a los servicios de seguridad compartidos, o implementarlos en soluciones de componentes reales que puedan integrarse fácilmente en una aplicación durante el desarrollo. Apoyar las tecnologías clave dentro de la organización, por ejemplo en caso de diferentes pilas de desarrollo. Tratar estas soluciones como aplicaciones reales con soporte apropiado en caso de preguntas o problemas.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

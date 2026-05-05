@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 77ca4b5e7ebc42558109829dffc2b80d
+
+#Link to the practice level that this activity belongs to
+level: 67fcd33f84364ef68fb88aba77de1a63
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: eba4b86963f44fa59b0b9389a1cfc59b
+
+#The title of this activity
+title: Verificar sistemáticamente la arquitectura de la aplicación en cuanto a seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Proceso consistente de revisión arquitectónica en toda la organización
+
+#A one sentence description of the activity
+shortDescription: Validar los mecanismos de seguridad de la arquitectura.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Verificar que la arquitectura de la solución aborde todos los requisitos de seguridad y cumplimiento normativo identificados. Para cada interfaz de la aplicación, iterar a través de la lista de requisitos de seguridad y cumplimiento normativo, y analizar la arquitectura para su provisión. Asimismo, realizar un análisis de interacción o flujo de datos para garantizar que los requisitos se aborden adecuadamente en diferentes componentes. Elaborar el análisis para mostrar las características a nivel de diseño que aborden cada requisito.
+
+  Realizar este tipo de análisis tanto en interfaces internas, por ejemplo entre capas, como en externas, por ejemplo aquellas que comprenden la superficie de ataque. Identificar y validar también las decisiones de diseño importantes realizadas como parte de la arquitectura, en particular cuando se desvían de las soluciones de seguridad compartidas disponibles en la organización. Finalmente, actualizar los hallazgos basándose en los cambios realizados durante el ciclo de desarrollo, y documentar como conclusiones de la evaluación aquellos requisitos que no se proporcionen claramente a nivel de diseño.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 91086153b98b46928e36dd031b27bdc2   #D-SR-1-A
+- 6e7a618abd564df5bb784ca54893bbee   #G-PC-1-A
+- 852c76292e8a41de92205b31cb3f4e49   #G-PC-1-B
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

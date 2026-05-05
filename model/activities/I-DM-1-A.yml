@@ -1,0 +1,55 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a5b57fc5fa0441b7b23f599b506c5752
+
+#Link to the practice level that this activity belongs to
+level: 97a46a074fe849a1af2c2d2d3dd09ba5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 93dff7be5f954f8d87d24f4261002508
+
+#The title of this activity
+title: Realizar seguimiento centralizado de defectos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia de defectos de seguridad conocidos que impactan en aplicaciones particulares
+
+#A one sentence description of the activity
+shortDescription: Introducir un seguimiento estructurado de defectos de seguridad y tomar decisiones fundamentadas basadas en esta información.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Introducir una definición común / comprensión de un defecto de seguridad y definir las formas más comunes de identificarlos. Estos incluyen típicamente, pero no se limitan a:
+
+  * Evaluaciones de amenazas
+  * Pruebas de penetración
+  * Salida de herramientas de análisis estático y dinámico
+  * Procesos de divulgación responsable o programas de recompensas por vulnerabilidades
+
+  Fomentar una cultura de transparencia y evitar culpar a ningún equipo por introducir o identificar defectos de seguridad. Registrar y realizar seguimiento de todos los defectos de seguridad en una ubicación definida. Esta ubicación no tiene que estar necesariamente centralizada para toda la organización; sin embargo, asegúrate de que puedas obtener una visión general de todos los defectos que afectan a una aplicación particular en cualquier momento. Definir y aplicar reglas de acceso para los defectos de seguridad registrados para mitigar el riesgo de fuga y abuso de esta información.
+
+  Introducir al menos una clasificación cualitativa rudimentaria de defectos de seguridad para que puedas priorizar los esfuerzos de corrección en consecuencia. Esforzarse por limitar la duplicación de información y la presencia de falsos positivos para aumentar la confiabilidad del proceso.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Ingeniero de Seguridad
+- Oficial de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

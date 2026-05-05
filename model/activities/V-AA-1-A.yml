@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 77ca4b5e7ebc42558109829dffc2b80d
+
+#Link to the practice level that this activity belongs to
+level: 39bc5d271fae4ea8ba53db7de7b2712c
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 0f611af10f974da497e7f3defe0c4f12
+
+#The title of this activity
+title: Evaluar la arquitectura de la aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión de la arquitectura de alto nivel y medidas de seguridad sensatas
+
+#A one sentence description of the activity
+shortDescription: Identificar los componentes de la arquitectura de aplicaciones e infraestructura y revisar el aprovisionamiento básico de seguridad.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Crear una vista de la arquitectura general y examinarla para el aprovisionamiento correcto de mecanismos de seguridad generales como autenticación, autorización, gestión de usuarios y derechos, comunicación segura, protección de datos, gestión de claves y gestión de registros. Considerar también el soporte para privacidad. Realizar esto basándose en artefactos del proyecto como documentos de arquitectura o diseño, o entrevistas con propietarios de negocio y personal técnico. Considerar también los componentes de infraestructura - estos son todos los sistemas, componentes y bibliotecas (incluidos SDKs) que no son específicos de la aplicación, pero proporcionan soporte directo para usar o gestionar la(s) aplicación(es) en la organización.
+
+  Anotar cualquier funcionalidad relacionada con seguridad en la arquitectura y revisar su aprovisionamiento correcto. Realizar esto de manera ad hoc, desde el punto de vista de usuarios anónimos, usuarios autorizados y roles específicos de la aplicación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes: |
+  Elementos requeridos para el riesgo
+    - conjunto de preguntas para evaluar
+    - niveles de riesgo para representar el riesgo de la aplicación
+    - cartera de riesgos
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

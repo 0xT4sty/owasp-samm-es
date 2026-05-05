@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 7344f4b153314dd8965361d23772aef1
+
+#Link to the practice level that this activity belongs to
+level: e3cf1d3c27b74262b9f842f27ca86333
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: a061ed8a5b1c4899bc95d9b1a10a469d
+
+#The title of this activity
+title: Estandarizar la orientación de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Se garantiza el conocimiento adecuado de seguridad de todos los empleados antes de trabajar en tareas críticas
+
+#A one sentence description of the activity
+shortDescription: Orientación estandarizada interna respecto a los estándares de desarrollo seguro de software de la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Implementar un programa de formación formal que requiera que cualquier persona involucrada en el ciclo de vida del desarrollo de software complete la formación apropiada específica de su rol y tecnología como parte del proceso de incorporación. En función de la criticidad de la aplicación y el rol del usuario, considere restringir el acceso hasta que se haya completado la formación de incorporación. Aunque la organización puede obtener algunos módulos externamente, el programa se facilita y gestiona internamente e incluye contenido específico de la organización que va más allá de las prácticas generales de seguridad. El programa tiene un plan de estudios definido, verifica la participación y evalúa la comprensión y competencia. La formación consiste en una combinación de prácticas recomendadas del sector y estándares internos de la organización, incluyendo formación en sistemas específicos utilizados por la organización.
+
+  Además de cuestiones directamente relacionadas con la seguridad, la organización incluye otros estándares en el programa, como complejidad del código, documentación del código, convenciones de nomenclatura y otras disciplinas relacionadas con procesos. Esta formación minimiza problemas derivados de que los empleados sigan prácticas incorporadas fuera de la organización y garantiza continuidad en el estilo y la competencia del código.
+
+  Para facilitar el seguimiento del progreso y la finalización exitosa de cada módulo de formación, la organización dispone de una plataforma de gestión del aprendizaje u otro portal centralizado con funcionalidad similar. Los empleados pueden monitorizar su progreso y tienen acceso a todos los recursos de formación incluso después de completar la formación inicial.
+
+  Revise al menos anualmente los problemas resultantes de que los empleados no sigan los estándares, políticas, procedimientos o prácticas de seguridad establecidas para evaluar la efectividad de la formación y garantizar que cubre todos los problemas relevantes para la organización. Actualice la formación periódicamente y forme a los empleados sobre cualquier cambio y deficiencia de seguridad más prevalente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+- 6e7a618abd564df5bb784ca54893bbee   #G-PC-1-A
+
+#Type Classification of the Document
+type: Activity

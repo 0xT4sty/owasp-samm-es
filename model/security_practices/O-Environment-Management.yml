@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice - Environment Management
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 942d679b0c9e41909f8bde728fdb1259
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 53a9cd5c2d3643f3b71e4e9d92b811e2
+
+#Official name of this practice
+name: Gestión de Entornos
+
+#Abbreviation of this practice
+shortName: EM
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica describe las actividades proactivas realizadas para mejorar y mantener la seguridad de los entornos en los que operan las aplicaciones de la organización.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  El trabajo de la organización en seguridad de aplicaciones no termina una vez que la aplicación entra en operación. Se lanzan regularmente nuevas características de seguridad y parches para los diversos elementos de la pila tecnológica que se utiliza, hasta que quedan obsoletos o dejan de recibir soporte.
+
+  La mayoría de las tecnologías en cualquier pila de aplicaciones no son seguras por defecto. Esto frecuentemente es intencional, para mejorar la compatibilidad hacia atrás o facilitar la configuración inicial. Por esta razón, garantizar la operación segura de la pila tecnológica de la organización requiere la aplicación consistente de configuraciones base seguras a todos los componentes. La práctica de Gestión de Entornos (GE) se enfoca en mantener su entorno limpio y seguro.
+
+  Las vulnerabilidades se descubren a lo largo de los ciclos de vida de las tecnologías en las que su organización confía, y se lanzan nuevas versiones que las abordan en diversos calendarios. Esto hace imprescindible monitorizar los informes de vulnerabilidades y realizar parches de manera ordenada y oportuna en todos los sistemas afectados.
+
+#The relative order of this practice in the business function
+order: 2
+
+#Who's the "owner" of this practice
+assignee: John DiLeo
+
+#Indication of progress to keep track of overall status
+progress: 80
+
+#Type Classification of the Document
+type: Practice

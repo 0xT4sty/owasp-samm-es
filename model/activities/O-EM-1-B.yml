@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Patching and Updating, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 1a7ad26d9e48411e95a63be79e1b90ea
+
+#Link to the practice level that this activity belongs to
+level: 8cb942eff46d41f38e6edc11849744a6
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 0721d5bd5d67479991b5b52f33dcd7b1
+
+#The title of this activity
+title: Aplicar parcheo de mejor esfuerzo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Mitigación de problemas conocidos en componentes de terceros
+
+#A one sentence description of the activity
+shortDescription: Realizar parcheo de mejor esfuerzo en componentes del sistema y de aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Identificar aplicaciones y componentes de terceros que necesiten ser actualizados o parcheados, incluyendo sistemas operativos subyacentes, servidores de aplicaciones y bibliotecas de código de terceros.
+
+  En este nivel de madurez, las actividades de identificación y parcheo son de mejor esfuerzo y _ad hoc_, sin un proceso gestionado para el seguimiento de versiones de componentes, actualizaciones disponibles y estado de parches. Sin embargo, pueden existir requisitos de alto nivel para las actividades de parcheo (por ejemplo, probar parches antes de llevarlos a producción), y los equipos de producto están logrando cumplimiento de mejor esfuerzo con esos requisitos.
+
+  Excepto para actualizaciones críticas de seguridad (por ejemplo, cuando se ha publicado públicamente un exploit para un componente de terceros), los equipos aprovechan las ventanas de mantenimiento establecidas para otros propósitos a fin de aplicar parches de componentes. Para software desarrollado por la organización, los parches de componentes se entregan a clientes y soluciones gestionadas por la organización únicamente como parte de lanzamientos de características.
+
+  Los equipos comparten su conocimiento de actualizaciones disponibles y sus experiencias con parcheo de forma _ad hoc_. Asegúrese de que los equipos puedan determinar las versiones de todos los componentes en uso, para evaluar si sus productos se ven afectados por una vulnerabilidad de seguridad cuando se notifique. Sin embargo, el proceso para generar y mantener listas de componentes puede requerir un esfuerzo significativo de analistas.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

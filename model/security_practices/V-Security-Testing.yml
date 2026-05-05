@@ -1,0 +1,37 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: fa340fa1816244d79f369ae82e998368
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: bb5488860c124b6e8076b023485023e1
+
+#Official name of this practice
+name: Pruebas de Seguridad
+
+#Abbreviation of this practice
+shortName: ST
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se enfoca en la detección y resolución de problemas básicos de seguridad mediante automatización, permitiendo que las pruebas manuales se centren en vectores de ataque más complejos.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Pruebas de Seguridad (ST) aprovecha el hecho de que, aunque las pruebas de seguridad automatizadas son rápidas y se escalan bien a numerosas aplicaciones, las pruebas en profundidad basadas en un buen conocimiento de una aplicación y su lógica de negocio a menudo solo son posibles mediante pruebas de seguridad manuales más lentas realizadas por expertos. Por lo tanto, cada corriente tiene un enfoque central.
+
+  La primera corriente se enfoca en establecer una línea base de seguridad común para detectar automáticamente los denominados "frutos bajos". Personaliza progresivamente las pruebas automatizadas para cada aplicación e incrementa su frecuencia de ejecución para detectar más defectos y regresiones más temprano, lo más cerca posible de su origen. Cuantos más defectos puedan detectar los procesos automatizados, más tiempo tendrán los expertos para utilizar su conocimiento y creatividad enfocándose en vectores de ataque más complejos y garantizar pruebas de aplicación en profundidad en la segunda corriente. Como la revisión manual es lenta y difícil de escalar, los revisores priorizan las pruebas de componentes en función de su riesgo, cambios recientes relevantes o próximos lanzamientos importantes. Las organizaciones también pueden acceder a experiencia externa participando en programas de recompensa por detección de vulnerabilidades, por ejemplo.
+
+  A diferencia de la práctica de Pruebas Dirigidas por Requisitos, que se enfoca en verificar que las aplicaciones implementen correctamente sus requisitos, el objetivo de esta práctica es descubrir debilidades técnicas y de lógica de negocio en la aplicación y hacerlas visibles para la dirección y los interesados empresariales, independientemente de los requisitos.
+
+#The relative order of this practice in the business function
+order: 3
+
+#Who's the "owner" of this practice
+assignee: Nessim Kisserli
+
+#Indication of progress to keep track of overall status
+progress: 50
+#Type Classification of the Document
+type: Practice

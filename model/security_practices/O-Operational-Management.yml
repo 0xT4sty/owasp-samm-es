@@ -1,0 +1,36 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice - Operational Management
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 942d679b0c9e41909f8bde728fdb1259
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 8f07145b5ea74388b2217895d5e7b5c2
+
+#Official name of this practice
+name: Gestión Operacional
+
+#Abbreviation of this practice
+shortName: OM
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se enfoca en las actividades de soporte operacional requeridas para mantener la seguridad a lo largo del ciclo de vida del producto.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Gestión Operacional (GO) se enfoca en actividades para garantizar que la seguridad se mantenga a lo largo de las funciones de soporte operacional. Aunque estas funciones no se realizan directamente por una aplicación, la seguridad general de la aplicación y sus datos depende de su correcta ejecución. Desplegar una aplicación en un sistema operativo sin soporte con vulnerabilidades sin parches, o no almacenar adecuadamente los medios de copia de seguridad, puede hacer que las protecciones integradas en esa aplicación sean irrelevantes.
+
+  Las funciones cubiertas por esta práctica incluyen, pero no se limitan a: aprovisionamiento, administración y desmantelamiento de sistemas; aprovisionamiento y administración de bases de datos; y copia de seguridad, restauración y archivado de datos.
+
+#The relative order of this practice in the business function
+order: 3
+
+#Who's the "owner" of this practice
+assignee: John DiLeo
+
+#Indication of progress to keep track of overall status
+progress: 80
+
+#Type Classification of the Document
+type: Practice

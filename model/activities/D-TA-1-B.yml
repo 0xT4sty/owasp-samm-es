@@ -1,0 +1,55 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+
+stream: ed5a9c3dd7884c88918a45dc9d231c5d
+
+#Link to the practice level that this activity belongs to
+level: a3d4045d5c0c4bd4a875784759539f0c
+
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 1ceadbb5a0024e2599821e7ce756f3a4
+
+#The title of this activity
+title: Realizar modelado básico de amenazas
+
+#Describe the benefit that is achieved by implementing this activity
+
+benefit: Identificación de defectos de diseño arquitectónico en tus aplicaciones
+
+#A one sentence description of the activity
+shortDescription: Realizar modelado de amenazas basado en riesgo y con el mejor esfuerzo posible, utilizando lluvia de ideas y diagramas existentes con listas de verificación de amenazas simples.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  El modelado de amenazas es una actividad estructurada para identificar, evaluar y gestionar amenazas del sistema, defectos de diseño arquitectónico y mitigaciones de seguridad recomendadas. Normalmente se realiza como parte de la fase de diseño o como parte de una evaluación de seguridad.
+
+  El modelado de amenazas es un ejercicio de equipo que incluye propietarios de productos, arquitectos, campeones de seguridad y evaluadores de seguridad. En este nivel de madurez, expón a equipos e interesados al modelado de amenazas para aumentar la conciencia de seguridad y crear una visión compartida sobre la seguridad del sistema.
+
+  En el nivel de madurez 1, realizas modelado de amenazas de forma puntual para aplicaciones de alto riesgo y utilizas listas de verificación de amenazas simples, como STRIDE. Evita talleres largos y listas excesivamente detalladas de amenazas de baja relevancia. Realiza el modelado de amenazas de forma iterativa para alinearte con paradigmas de desarrollo más iterativos. Si añades nueva funcionalidad a una aplicación existente, céntrate únicamente en las funciones recién añadidas en lugar de intentar cubrir el alcance completo. Un buen punto de partida son los diagramas existentes que anotarás durante talleres de discusión. Siempre persiste el resultado de una discusión de modelado de amenazas para su uso posterior.
+
+  Tu herramienta más importante para comenzar el modelado de amenazas es una pizarra blanca, una pizarra inteligente o una hoja de papel. Apunta a la conciencia de seguridad, un proceso simple y resultados accionables en los que acuerdes con tu equipo.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

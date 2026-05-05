@@ -1,0 +1,59 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f7b501627954c6cb03342196b2065a7
+
+#Link to the practice level that this activity belongs to
+level: 46f16450b23d4c29a5cf19b056c2636e
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 857a43e335ba467598eca99d48ea0076
+
+#The title of this activity
+title: Revisar dependencias de aplicaciones en cuanto a seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia total de problemas de seguridad conocidos en dependencias
+
+#A one sentence description of the activity
+shortDescription: Evalúa las dependencias utilizadas y asegúrate de reaccionar de manera oportuna ante situaciones que representen riesgo para tus aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Evalúa las dependencias utilizadas y establece una lista de las aceptables aprobadas para su uso dentro de un proyecto, equipo u organización más amplia conforme a un conjunto de criterios definidos.
+
+  Introduce un repositorio central de dependencias desde el que se pueda compilar todo el software.
+
+  Revisa regularmente las dependencias utilizadas para garantizar que:
+
+  * sigan siendo correctamente licenciadas
+  * no existan vulnerabilidades conocidas y significativas que afecten a tus aplicaciones
+  * la dependencia siga siendo soportada y mantenida activamente
+  * estés utilizando una versión actual
+  * exista una razón válida para incluir la dependencia
+
+  Reacciona de forma rápida y adecuada ante incumplimientos tratándolos como defectos. Considera utilizar una herramienta automatizada para escanear dependencias vulnerables y asignar los problemas identificados a los respectivos equipos de desarrollo.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: TBS.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Arquitecto
+- Desarrollador
+- Ingeniero de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

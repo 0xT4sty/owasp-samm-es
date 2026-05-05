@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Data Protection, Level 2
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9c6bf45a97ae4149a44c4a5d97ea6a40
+
+#Link to the practice level that this activity belongs to
+level: 76f8a2e68065467ba9bd2b5ac625490b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 82a962e3dcc44b1086760de517aaa3c1
+
+#The title of this activity
+title: Establecer un catálogo de datos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Manejo normalizado de diferentes clases de datos sensibles
+
+#A one sentence description of the activity
+shortDescription: Desarrollar catálogo de datos y establecer política de protección de datos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  En este nivel de madurez, las actividades de Protección de Datos se centran en la gestión activa de su administración de datos. Establezca controles técnicos y administrativos para proteger la confidencialidad de los datos sensibles, así como la integridad y disponibilidad de todos los datos bajo su cuidado, desde su creación/recepción inicial hasta la destrucción de copias de seguridad al final de su período de retención.
+
+  Identifique los datos almacenados, procesados y transmitidos por las aplicaciones, y recopile información sobre sus tipos, niveles de sensibilidad (clasificación) y ubicación(es) de almacenamiento en su catálogo de datos. Identifique claramente los registros o elementos de datos sujetos a regulación específica. Establecer una única fuente de verdad respecto a los datos con los que trabaja respalda la selección más granular de controles para su protección. La recopilación de esta información mejora la precisión, oportunidad y eficiencia de sus respuestas a consultas relacionadas con datos (por ejemplo, de auditores, equipos de respuesta a incidentes o clientes), y respalda las actividades de modelado de amenazas y cumplimiento normativo.
+
+  Basándose en su Política de Protección de Datos, establezca procesos y procedimientos para proteger y preservar datos a lo largo de toda su vida útil, ya sea en reposo, durante el procesamiento o en tránsito. Dedique especial atención al manejo y protección de datos sensibles fuera del sistema de procesamiento activo, incluyendo, pero no limitado a: almacenamiento, retención y destrucción de copias de seguridad; y el etiquetado, cifrado y protección física de medios de almacenamiento sin conexión. Sus procesos y procedimientos abarcan la implementación de todos los controles adoptados para cumplir con restricciones reglamentarias, contractuales u otras sobre ubicaciones de almacenamiento, acceso del personal y otros factores.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

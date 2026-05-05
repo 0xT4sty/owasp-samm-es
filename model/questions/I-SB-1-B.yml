@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: bed0489cae4e4401b1d44d56ad36c109
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 1e28b82cc3ba4e4ea2552746e17c25af
+
+#One-sentence description of the criterium
+text: ¿Dispones de un conocimiento sólido de las dependencias en las que confías?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Tienes una lista de materiales (BOM) actualizada para cada aplicación
+- Puedes identificar rápidamente qué aplicaciones se ven afectadas por un CVE particular
+- Has analizado, abordado y documentado hallazgos de dependencias al menos una vez en los últimos tres meses
+type: Question

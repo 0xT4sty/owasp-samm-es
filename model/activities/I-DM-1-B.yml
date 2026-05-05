@@ -1,0 +1,53 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 55bf5184ff7d4b76a444e52a28c803d9
+
+#Link to the practice level that this activity belongs to
+level: 97a46a074fe849a1af2c2d2d3dd09ba5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d1cb54f1ddd3432480513df320fc0ff8
+
+#The title of this activity
+title: Definir métricas básicas de defectos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Identificación de mejoras rápidas derivadas de la información disponible sobre defectos
+
+#A one sentence description of the activity
+shortDescription: Revisar regularmente los defectos de seguridad registrados previamente y derivar mejoras rápidas de métricas básicas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Una vez por período de tiempo definido (típicamente al menos una vez por año), revise tanto los defectos de seguridad registrados resueltos como los aún abiertos en cada equipo y extraiga métricas básicas de los datos disponibles. Estas podrían incluir:
+
+  * El número total de defectos frente al número total de actividades de verificación. Esto podría darle una idea de si está buscando defectos con una intensidad y calidad adecuadas.
+  * Los componentes de software en los que residen los defectos. Esto es indicativo de dónde podría ser más necesaria la atención y dónde es más probable que aparezcan fallos de seguridad en el futuro.
+  * El tipo o categoría del defecto, que sugiere áreas donde el equipo de desarrollo necesita más formación.
+  * La severidad del defecto, que puede ayudar al equipo a comprender la exposición al riesgo del software.
+
+  Identifique y ejecute actividades sensatas de mejora rápida que pueda derivar del conocimiento recién adquirido. Estas podrían incluir cosas como una sesión de intercambio de conocimientos sobre un tipo particular de vulnerabilidad o realizar o automatizar un escaneo de seguridad.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por definir.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Desarrollador
+- Campeón de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Activity Stream - System Decom./Legacy Mgmt.
+# ===========================================================
+#Link to the security practice that this stream belongs to
+practice: 8f07145b5ea74388b2217895d5e7b5c2
+
+#Unique identifier to refer to this stream
+id: a0d2ec4c6daa43369c07644b8745a7bd
+
+#Official stream name
+name: Desmantelamiento de Sistemas / Gestión de Sistemas Heredados
+
+#Stream letter, A or B
+letter: B
+
+#Multi-paragraph explanation of the stream
+description: |
+  Desde la perspectiva de la organización como consumidora de recursos, las actividades en este flujo se centran en la identificación, gestión y seguimiento de sistemas, aplicaciones, dependencias de aplicaciones y servicios que ya no se utilizan, han alcanzado el final de su vida útil o ya no se desarrollan o soportan activamente. La eliminación de sistemas y servicios no utilizados mejora la mantenibilidad del entorno y reduce la superficie de ataque de la organización, al tiempo que proporciona ahorros de costes directos e indirectos (por ejemplo, reducción del número de licencias, reducción del volumen de registros o reducción del esfuerzo del analista).
+
+
+#Relative order of the stream within the security stream  (A=1 ; B=2)
+order: 2
+
+#Type Classification of the Document
+type: Stream

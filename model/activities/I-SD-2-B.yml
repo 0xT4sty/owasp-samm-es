@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9a5f26d77f204467bdda7ffa09109d73
+
+#Link to the practice level that this activity belongs to
+level: 3e89d1fa6cba4516a3ec446faaab5b84
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 4729b4bd6dca4d58a68cb854ad4409a6
+
+#The title of this activity
+title: Incluir secretos de aplicación durante el despliegue
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección de posibles filtraciones de secretos de producción
+
+#A one sentence description of the activity
+shortDescription: Inyectar secretos dinámicamente durante el proceso de despliegue desde almacenamiento reforzado y auditar todo acceso humano a los mismos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Implementar un proceso automatizado para añadir credenciales y secretos a archivos de configuración durante el proceso de despliegue en respectivos entornos. De esta manera, los desarrolladores y operadores no ven ni manipulan estos valores sensibles.
+
+  Implementar comprobaciones que detecten la presencia de secretos en repositorios de código y archivos, ejecutándolas periódicamente. Configurar herramientas para buscar cadenas conocidas y cadenas desconocidas con alta entropía. En sistemas como repositorios de código, donde existe historial, incluir las versiones en las comprobaciones. Marcar los posibles secretos descubiertos como valores sensibles y eliminarlos donde sea apropiado. Si no puede eliminarlos de un archivo histórico en un repositorio de código, por ejemplo, es posible que deba actualizar el valor en el sistema que consume el secreto. De esta manera, si un atacante descubre el secreto, no será útil para él.
+
+  Hacer que el sistema utilizado para almacenar y procesar los secretos y credenciales sea robusto desde una perspectiva de seguridad. Cifrar todos los secretos en reposo y en tránsito. Los usuarios que configuran este sistema y los secretos que contiene están sujetos al principio de mínimo privilegio. Por ejemplo, un desarrollador podría necesitar gestionar los secretos para un entorno de desarrollo, pero no para un entorno de prueba de aceptación de usuario o de producción.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Administrador
+- Desarrollador
+- Ingeniero de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

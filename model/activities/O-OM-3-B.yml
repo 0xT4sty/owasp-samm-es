@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Decom/Legacy, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a0d2ec4c6daa43369c07644b8745a7bd
+
+#Link to the practice level that this activity belongs to
+level: 2a059c7d07c34b9897e49e6295501608
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 8ab46d242edd413d99a6c1991aef2416
+
+#The title of this activity
+title: Revisar regularmente el estado del ciclo de vida de la aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Visibilidad completa del ciclo de vida de todos los activos de software
+
+#A one sentence description of the activity
+shortDescription: Gestionar de forma proactiva las hojas de ruta de migración, tanto para dependencias sin soporte al final de su vida útil, como para versiones heredadas del software entregado.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Evaluar regularmente el estado del ciclo de vida y el estado de soporte de cada activo de software y componente de infraestructura subyacente, y estimar su fin de vida útil. Seguir un proceso bien definido para mitigar activamente los riesgos de seguridad derivados de que los activos/componentes se aproximen a su fin de vida útil. Revisar y actualizar regularmente el proceso para reflejar los aprendizajes obtenidos.
+
+  Establecer un plan de soporte del producto que proporcione cronogramas claros para finalizar el soporte en versiones anteriores del producto. Limitar las versiones del producto en uso activo a solo un pequeño número (por ejemplo, solo N.x.x y N-1.x.x). Establecer y publicitar cronogramas para discontinuar el soporte en versiones anteriores, e involucrarse de forma proactiva con clientes y grupos de usuarios para evitar la interrupción del servicio o soporte.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

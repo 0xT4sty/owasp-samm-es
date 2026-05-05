@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 94bb47791e3d462cbf5f71ebb1a1327a
+
+#Link to the practice level that this activity belongs to
+level: 561e85a7fb114b1d976acce95d0b41ee
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: c1778728d66e4b83b59a42405a90598a
+
+#The title of this activity
+title: Definir la estrategia de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Hoja de ruta disponible y acordada del programa de seguridad de aplicaciones
+
+#A one sentence description of the activity
+shortDescription: Publicar una estrategia unificada para la seguridad de aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Basándose en la magnitud de los activos, amenazas y tolerancia al riesgo, desarrollar un plan estratégico de seguridad y presupuesto para abordar las prioridades empresariales en torno a la seguridad de aplicaciones. El plan cubre de 1 a 3 años e incluye hitos coherentes con los impulsores empresariales y riesgos de la organización. Proporciona iniciativas tácticas y estratégicas y sigue una hoja de ruta que hace visible su alineación con las prioridades y necesidades empresariales.
+
+  En la hoja de ruta, lograr un equilibrio entre cambios que requieren gastos financieros, cambios de procesos y procedimientos, y cambios que impactan la cultura de la organización. Este equilibrio ayuda a lograr múltiples hitos de forma concurrente sin sobrecargar ni agotar los recursos disponibles o los equipos de desarrollo. Los hitos son lo suficientemente frecuentes para ayudar a monitorizar el éxito del programa y desencadenar ajustes oportunos en la hoja de ruta.
+
+  Para que el programa sea exitoso, el equipo de seguridad de aplicaciones obtiene la aprobación de los interesados de la organización y de los equipos de desarrollo de aplicaciones. Un plan publicado está disponible para cualquier persona que sea necesaria para apoyar o participar en su implementación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

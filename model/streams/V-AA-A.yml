@@ -1,0 +1,23 @@
+# ===========================================================
+# OWASP SAMM2 Activity Stream template/sample
+# ===========================================================
+#Link to the security practice that this stream belongs to
+practice: 53f2da68c37a4ced8d5e767298fba589
+
+#Unique identifier to refer to this stream
+id: 77ca4b5e7ebc42558109829dffc2b80d
+
+#Official stream name
+name: Validación de Arquitectura
+
+#Stream letter, A or B
+letter: A
+
+#Multi-paragraph explanation of the stream
+description: |
+  La validación de arquitectura confirma la seguridad del software y la arquitectura de apoyo mediante la identificación de componentes de arquitectura de aplicación e infraestructura y la verificación de su cumplimiento de objetivos y requisitos de seguridad.
+
+#Relative order of the stream within the security stream  (A=1 ; B=2)
+order: 1
+#Type Classification of the Document
+type: Stream

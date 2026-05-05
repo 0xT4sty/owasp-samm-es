@@ -1,0 +1,61 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 7344f4b153314dd8965361d23772aef1
+
+#Link to the practice level that this activity belongs to
+level: e8de5ea176cc455bba89f0e2d1ea1f16
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 05073fb130c74143a12a6ba74a44c580
+
+#The title of this activity
+title: Personalizar la formación en seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Empleados con roles relevantes formados según su función específica
+
+#A one sentence description of the activity
+shortDescription: Ofrecer orientación específica por tecnología y rol, incluyendo los matices de seguridad de cada lenguaje y plataforma.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Impartir formación en seguridad dirigida por instructor o mediante CBT específica para los roles y tecnologías de la organización, comenzando por el equipo de desarrollo principal. La organización personaliza la formación para directores de producto, desarrolladores de software, evaluadores y auditores de seguridad, basándose en las necesidades técnicas de cada grupo.
+
+  - Los directores de producto reciben formación sobre temas relacionados con las funciones empresariales de SAMM y prácticas de seguridad, con énfasis en requisitos de seguridad, modelado de amenazas y seguimiento de defectos.
+  - Los desarrolladores reciben formación sobre estándares de codificación y mejores prácticas para las tecnologías con las que trabajan, para garantizar que la formación beneficie directamente la seguridad de las aplicaciones. Tienen una comprensión técnica sólida de las vulnerabilidades incluidas en OWASP Top 10, o debilidades similares relevantes para las tecnologías y marcos utilizados (p. ej. móvil), y las estrategias de remediación más comunes para cada problema.
+  - Los evaluadores reciben formación sobre las diferentes herramientas de prueba y mejores prácticas para las tecnologías utilizadas en la organización, y en herramientas que identifican defectos de seguridad.
+  - Los auditores de seguridad reciben formación sobre el ciclo de vida del desarrollo de software, los mecanismos de seguridad de aplicaciones utilizados en la organización, y el proceso para notificar defectos de seguridad para su remediación.
+  - Los Campeones de Seguridad reciben formación sobre temas de seguridad de varias fases del SDLC. Reciben la misma formación que desarrolladores y evaluadores, pero además entienden el modelado de amenazas y el diseño seguro, así como herramientas y tecnologías de seguridad que pueden integrarse en el entorno de compilación.
+
+  Incluir todo el contenido de formación de las actividades de Nivel de Madurez 1 de este flujo y contenido adicional específico de rol y tecnología. Eliminar aspectos innecesarios de la formación.
+
+  Idealmente, identificar un experto en la materia en cada tecnología para asistir en la adquisición o desarrollo del contenido de formación y actualizarlo regularmente. La formación consiste en demostraciones de explotación de vulnerabilidades utilizando aplicaciones debilitadas intencionadamente, tales como WebGoat o Juice Shop. Incluir resultados de la prueba de penetración anterior como ejemplos de vulnerabilidades y estrategias de remediación implementadas. Solicitar a un evaluador de penetración que asista en el desarrollo de ejemplos de demostraciones de explotación de vulnerabilidades.
+
+  La formación es obligatoria para todos los empleados y contratistas involucrados en el desarrollo de software, e incluye un registro auditable para demostrar el cumplimiento. Siempre que sea posible, la formación debe incluir también una prueba para garantizar la comprensión, no solo el cumplimiento. Actualizar e impartir la formación anualmente para incluir cambios en la organización, tecnología y tendencias. Realizar encuestas a los participantes de la formación para evaluar la calidad y relevancia de la misma. Recopilar sugerencias de otra información relevante para su trabajo o entornos.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes: |
+  ** Referencias **
+  - [OWASP Top 10 Project](https://www.owasp.org/index.php/Category:OWASP_Top_Ten_Project)
+  - [OWASP WebGoat Project](https://www.owasp.org/index.php/Category:OWASP_WebGoat_Project)
+  - [OWASP Juice Shop Project](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project)
+  - [OWASP Training Resources](https://www.owasp.org/index.php/OWASP_Training)
+
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

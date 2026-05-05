@@ -1,0 +1,56 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 55bf5184ff7d4b76a444e52a28c803d9
+
+#Link to the practice level that this activity belongs to
+level: 5a25ae9bc9134d6387128ea925c81845
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: f2a309b82fbc46cfb2f11c9cde20dc0a
+
+#The title of this activity
+title: Utilizar métricas para mejorar la estrategia de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Estrategia de seguridad optimizada basada en información de defectos
+
+#A one sentence description of the activity
+shortDescription: Mejore continuamente sus métricas de gestión de defectos de seguridad y correlacionelas con otras fuentes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Revise regularmente (al menos una vez al año) las métricas de gestión de defectos que está recopilando y compare el esfuerzo necesario para recopilar y hacer seguimiento de estas con los resultados esperados. Tome decisiones fundamentadas sobre la eliminación de métricas que no aporten el valor global esperado. Siempre que sea posible, incluya y automatice actividades de verificación de la calidad de los datos recopilados y asegure una mejora sostenible si se detectan diferencias.
+
+  Agregue los datos con su inteligencia de amenazas y métricas de gestión de incidentes, y utilice los resultados como entrada para otras iniciativas en toda la organización, tales como:
+
+  * Planificación de formación en seguridad para diverso personal
+  * Mejora de las actividades de verificación de seguridad tanto para software desarrollado internamente como externamente
+  * Gestión de la cadena de suministro, por ejemplo, realizando auditorías de seguridad de organizaciones asociadas
+  * Seguimiento de ataques contra su infraestructura y aplicaciones
+  * Inversión en infraestructura de seguridad o controles compensatorios
+  * Dotación de personal a su equipo de seguridad y establecimiento del presupuesto de seguridad
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: TBS.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Responsable de Seguridad
+- Ingeniero de Seguridad
+- Gestor
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- ef0b56870b734b13868697017a9b605e   #G-SM-1-A
+
+#Type Classification of the Document
+type: Activity

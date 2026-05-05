@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 102ad02df5dc4a8eb3837ef4ca2c1af4
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 32b3bdd85d3a4d53827960004f9d1c7e
+
+#Official name of this practice
+name: Estrategia y Métricas
+
+#Abbreviation of this practice
+shortName: SM
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica constituye la base de sus actividades de software seguro mediante la construcción de un plan global.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La garantía de software implica muchas actividades y preocupaciones diferentes. Sin un plan global, podría estar invirtiendo mucho esfuerzo en la construcción segura, cuando de hecho sus esfuerzos podrían estar desalineados, desproporcionados o incluso contraproducentes. El objetivo de la práctica de Estrategia y Métricas (SM) es construir un plan eficiente y efectivo para alcanzar sus objetivos de seguridad del software dentro de su organización.
+
+  Un programa de seguridad del software que selecciona y prioriza actividades del resto del modelo sirve como base para sus esfuerzos. La práctica trabaja en la construcción del plan, su mantenimiento y difusión.
+
+  Al mismo tiempo, desea hacer seguimiento de su postura de seguridad y mejoras del programa. Se incluye un enfoque basado en métricas para garantizar una visión precisa de sus actividades. Medir es conocer.
+
+#The relative order of this practice in the business function
+order: 1
+
+#Who's the "owner" of this practice
+assignee: Yan Kravchenko
+
+#Indication of progress to keep track of overall status
+progress: 90
+
+#Type Classification of the Document
+type: Practice

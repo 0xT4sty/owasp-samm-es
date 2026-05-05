@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+
+stream: ed5a9c3dd7884c88918a45dc9d231c5d
+
+#Link to the practice level that this activity belongs to
+level: 21a59897dbeb4d7fa4603a0f24362c2b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: e931a744c2864bef85a3fa75ce7e214f
+
+#The title of this activity
+title: Optimizar la evaluación de amenazas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Garantía de mejora continua de las actividades de evaluación de amenazas
+
+#A one sentence description of the activity
+shortDescription: Optimización y automatización continua de su metodología de evaluación de amenazas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  La evaluación de amenazas está integrada en su SDLC y se ha convertido en parte de la cultura de seguridad de los desarrolladores. Se crean y mejoran patrones de riesgo reutilizables, que comprenden bibliotecas de amenazas relacionadas, defectos de diseño y mitigaciones de seguridad, basados en los modelos de amenazas de la organización. Revisa regularmente (p. ej., anualmente) los modelos de amenazas existentes para verificar que no haya nuevas amenazas relevantes para sus aplicaciones.
+
+  Optimiza su metodología de evaluación de amenazas. Captura las lecciones aprendidas de los modelos de amenazas y las utiliza para mejorar su metodología de evaluación de amenazas. Revisa las categorías de amenazas relevantes para su organización y actualiza su metodología según corresponda. De vez en cuando, evalúa la calidad de sus modelos de amenazas de forma independiente.
+
+  Automatiza partes de su proceso de evaluación de amenazas con herramientas de evaluación de amenazas. Integra sus herramientas de evaluación de amenazas con otras herramientas de seguridad, como herramientas de verificación de seguridad y herramientas de seguimiento de riesgos. Considera prácticas de "evaluación de amenazas como código" para integrar artefactos de evaluación de amenazas con el código de la aplicación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

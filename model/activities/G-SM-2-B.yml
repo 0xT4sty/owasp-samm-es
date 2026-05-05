@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f1cac3c2e724823b3b48a7e797520b4
+
+#Link to the practice level that this activity belongs to
+level: 561e85a7fb114b1d976acce95d0b41ee
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: c1aef0137df1400cbdd3c660b609b7b2
+
+#The title of this activity
+title: Establecer KPIs estratégicos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia sobre el rendimiento de tu programa de seguridad de aplicaciones
+
+#A one sentence description of the activity
+shortDescription: Establece objetivos e indicadores clave de rendimiento (KPIs) para medir la efectividad del programa.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Una vez que la organización ha definido sus métricas de seguridad de aplicaciones, recopila información suficiente para establecer objetivos realistas. Prueba las métricas identificadas para asegurar que puedas recopilar datos de forma consistente y eficiente durante un período corto. Después del período de pruebas inicial, la organización debe disponer de suficiente información para comprometerse con objetivos expresados mediante Indicadores Clave de Rendimiento (KPIs).
+
+  Aunque varias mediciones son útiles para supervisar el programa de seguridad de la información y su efectividad, los KPIs incluyen las métricas más significativas y eficaces. Procura eliminar la volatilidad común en los entornos de desarrollo de aplicaciones de los KPIs para reducir las posibilidades de resultados desfavorables derivados de mediciones individuales temporales o engañosas. Fundamenta los KPIs en métricas consideradas valiosas no solo para los profesionales de seguridad de la información, sino también para los responsables del éxito general de la aplicación y el liderazgo de la organización. Considera los KPIs como indicadores definitivos del éxito de todo el programa y trátalos como acciones concretas.
+
+  Documenta completamente los KPIs y distribúyelos a los equipos que contribuyen al éxito del programa, así como al liderazgo de la organización. Idealmente, incluye una breve explicación de las fuentes de información para cada KPI y su significado cuando los números son altos o bajos. Incorpora objetivos a corto y largo plazo, así como rangos para mediciones inaceptables que requieran intervención inmediata. Comparte planes de acción con los equipos de seguridad de aplicaciones y desarrollo de aplicaciones para garantizar total transparencia en la comprensión de los objetivos y metas de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

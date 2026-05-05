@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: efb5d1f275504173899da345ef5bbe8e
+
+#Link to the practice level that this activity belongs to
+level: df5a0be1889a4b06835193892803dde5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 99989f86dabc4a7a87fbe6a274c99ca3
+
+#The title of this activity
+title: Verificar la efectividad de los controles de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Efectividad verificada de tus controles de seguridad estándar
+
+#A one sentence description of the activity
+shortDescription: Pruebas de controles de seguridad de software.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Realizar pruebas de seguridad para verificar que los controles de seguridad de software estándar funcionan según lo esperado. A nivel general, esto significa probar el funcionamiento correcto de los controles de confidencialidad, integridad y disponibilidad de los datos así como del servicio. Las pruebas de seguridad incluyen al menos pruebas de autenticación, control de acceso, validación de entrada, codificación, escapado de datos y controles de cifrado. El objetivo de las pruebas es validar que los controles de seguridad se implementan correctamente.
+
+  Las pruebas de seguridad validan los controles de seguridad de software relevantes. Realizar pruebas de seguridad de verificación de controles manualmente o con herramientas, cada vez que la aplicación cambie su uso de los controles. Se pueden utilizar técnicas como feature toggles y pruebas A/B para exponer progresivamente las funcionalidades a audiencias más amplias una vez que se hayan validado suficientemente. La verificación de controles de software es obligatoria para todo el software que forma parte del programa SAMM.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,34 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: 88c296acaae841a2b2fc5314bff44cb4
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 5702908efca4499e87a0239f32920d9b
+
+#Official name of this practice
+name: Requisitos de Seguridad
+
+#Abbreviation of this practice
+shortName: SR
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se centra en definir requisitos de seguridad apropiados para tu software y tus proveedores de software.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Requisitos de Seguridad (RS) se enfoca en los requisitos de seguridad que son importantes en el contexto del software seguro. Un primer tipo se ocupa de requisitos típicos relacionados con software, para especificar objetivos y expectativas que protejan el servicio y los datos en el núcleo de la aplicación. Un segundo tipo se ocupa de requisitos relativos a organizaciones proveedoras que forman parte del contexto de desarrollo de la aplicación, en particular para desarrollo externalizando. Es importante alinear las expectativas en términos de desarrollo seguro porque el desarrollo externalizado puede tener un impacto significativo en la seguridad de la aplicación. La seguridad de bibliotecas técnicas de terceros (3rd party) es parte de la cadena de suministro de software (véase Construcción Segura), y no se incluye en esta práctica.
+
+#The relative order of this practice in the business function
+order: 2
+
+#Who's the "owner" of this practice
+assignee: John Ellingsworth
+
+#Indication of progress to keep track of overall status
+progress: 50
+
+#Type Classification of the Document
+type: Practice

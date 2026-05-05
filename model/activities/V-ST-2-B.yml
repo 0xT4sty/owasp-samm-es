@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8a64c7b0b35a458ea436260d5e414dfa
+
+#Link to the practice level that this activity belongs to
+level: 6291462e1894467d807b913ef7da4beb
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 346ed576f0a94147ba2b8148abc3c73a
+
+#The title of this activity
+title: Establecer un proceso de pruebas de penetración
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión de la resiliencia de la aplicación desde una perspectiva de caja negra
+
+#A one sentence description of the activity
+shortDescription: Realizar pruebas de penetración manuales.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Utilizando el conjunto de casos de prueba de seguridad identificados para cada proyecto, realizar pruebas de penetración manuales para evaluar el desempeño del sistema frente a cada caso. Generalmente, esto ocurre durante la fase de pruebas previa al lanzamiento e incluye tanto pruebas de penetración manuales estáticas como dinámicas. En casos donde el software no puede ser probado de manera realista fuera de producción, el uso de técnicas como despliegues azul-verde o pruebas A/B puede permitir pruebas de seguridad aisladas en producción.
+
+  Los casos de prueba de penetración incluyen tanto pruebas específicas de la aplicación para verificar la solidez de la lógica de negocio, como pruebas de vulnerabilidades comunes para comprobar el diseño e implementación. Una vez especificados, el personal de aseguramiento de calidad o desarrollo con conocimientos de seguridad puede ejecutar los casos de prueba de seguridad. El grupo central de seguridad del software supervisa la primera ejecución de casos de prueba de seguridad para un equipo de proyecto con el fin de asistir y orientar a los campeones de seguridad del equipo.
+
+  Muchas organizaciones ofrecen programas de "Bug Bounty" que invitan a investigadores de seguridad a encontrar vulnerabilidades en aplicaciones e informar sobre ellas responsablemente a cambio de recompensas. Este enfoque permite a las organizaciones acceder a un conjunto más amplio de talento, especialmente aquellas que carecen de capacidad interna suficiente o requieren garantías adicionales.
+
+  Antes del lanzamiento o despliegue masivo, las partes interesadas revisan los resultados de las pruebas de seguridad y aceptan los riesgos indicados por las pruebas de seguridad fallidas en el momento del lanzamiento. Establece un cronograma concreto para abordar las brechas a lo largo del tiempo. Difunde el conocimiento de las pruebas de seguridad manuales y los resultados en todo el equipo de desarrollo para mejorar el conocimiento y la conciencia de seguridad dentro de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

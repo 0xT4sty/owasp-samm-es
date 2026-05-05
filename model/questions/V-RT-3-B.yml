@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: d975bb1ce1dd4d61a6039b0a4a05926e
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: d096060a4d864133afcbdd1397b95827
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 814caca2fc5241dcb90c48302ac031b2
+
+#One-sentence description of the criterium
+text: ¿Realizas pruebas de denegación de servicio y pruebas de estrés de seguridad?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Las pruebas de estrés se dirigen a recursos específicos de la aplicación (p. ej., agotamiento de memoria al guardar grandes cantidades de datos en una sesión de usuario)
+- Diseñas pruebas en torno a personas interesadas relevantes con capacidades bien definidas (conocimiento, recursos)
+- Realimentas los resultados a las prácticas de Diseño
+type: Question

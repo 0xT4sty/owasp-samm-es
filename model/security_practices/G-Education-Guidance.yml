@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 102ad02df5dc4a8eb3837ef4ca2c1af4
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: 483a0a1b78264cafbc470ce72d557332
+
+#Official name of this practice
+name: Educación y Orientación
+
+#Abbreviation of this practice
+shortName: EG
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se centra en aumentar el conocimiento en la organización respecto al desarrollo seguro de software.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Educación y Orientación (EO) se enfoca en dotar al personal involucrado en el ciclo de vida del software con conocimiento y recursos para diseñar, desarrollar e implementar software seguro. Con un mejor acceso a la información, los equipos de proyecto pueden identificar y mitigar de forma proactiva los riesgos de seguridad específicos que aplican a su organización.
+
+  Un tema principal de mejora en los Objetivos es proporcionar formación a los empleados e incrementar su conciencia de seguridad, ya sea a través de sesiones dirigidas por instructores o módulos basados en ordenador. A medida que una organización avanza, construye una amplia base de formación comenzando con desarrolladores y extendiéndose a otros roles, culminando con la adición de formación basada en roles para garantizar la aplicabilidad y efectividad.
+
+  Además de la formación, esta práctica también requiere que la organización realice una inversión significativa en mejorar la cultura organizacional para promover la seguridad de aplicaciones a través de la colaboración entre equipos. Las herramientas de colaboración y la mayor transparencia entre tecnologías y herramientas apoyan este enfoque para mejorar la seguridad de las aplicaciones.
+
+#The relative order of this practice in the business function
+order: 3
+
+#Who's the "owner" of this practice
+assignee: Yan Kravchenko
+
+#Indication of progress to keep track of overall status
+progress: 90
+
+#Type Classification of the Document
+type: Practice

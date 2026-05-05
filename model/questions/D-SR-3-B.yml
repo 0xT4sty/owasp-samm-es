@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: a9f56795ac84426c9e45f9471e82a8d7
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: d096060a4d864133afcbdd1397b95827
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 497753e656514aa6bdf3030bebcb3fbe
+
+#One-sentence description of the criterium
+text: ¿Están los proveedores alineados con los controles de seguridad estándar y las herramientas y procesos de desarrollo de software que utiliza la organización?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- El proveedor cuenta con un SDLC seguro que incluye compilación segura, despliegue seguro, gestión de defectos y gestión de incidentes, cumple con las expectativas de seguridad de su organización y puede demostrar la efectividad operativa de las prácticas.
+- Verifica que la solución cumpla los objetivos de calidad y seguridad antes de cada versión principal
+- Cuando los procesos de verificación estándar no están disponibles, utiliza controles compensatorios como análisis de composición de software y pruebas de penetración independientes
+type: Question

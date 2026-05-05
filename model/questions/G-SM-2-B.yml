@@ -1,0 +1,26 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: c1aef0137df1400cbdd3c660b609b7b2
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: 439e7b91e6b446ae83b4d1efe831a97d
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 26f12b057f2b44f386d9af391383b590
+
+#One-sentence description of the criterium
+text: ¿Has definido Indicadores Clave de Rendimiento (KPI) a partir de las métricas disponibles de seguridad de aplicaciones?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Defines KPI después de recopilar información suficiente para establecer objetivos realistas
+- Desarrollas KPI con el apoyo de la dirección y los equipos responsables de la seguridad de aplicaciones
+- Los KPI están disponibles para los equipos de aplicaciones e incluyen umbrales de aceptabilidad y orientación en caso de que los equipos necesiten tomar medidas
+- El éxito del programa de seguridad de aplicaciones es claramente visible basándose en los KPI definidos
+type: Question

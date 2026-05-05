@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Patching and Updating, Level 2
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 1a7ad26d9e48411e95a63be79e1b90ea
+
+#Link to the practice level that this activity belongs to
+level: 354292b7198b48bb8c4909e0d7e29f68
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: b7f1d18fbe724a148f039ce036de98ef
+
+#The title of this activity
+title: Formalizar la gestión de parches
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Aplicación de parches consistente y proactiva de los componentes de la pila tecnológica
+
+#A one sentence description of the activity
+shortDescription: Realizar la aplicación regular de parches en componentes del sistema y aplicaciones, en toda la pila tecnológica. Garantizar la entrega oportuna de parches a los clientes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar y seguir un proceso bien definido para gestionar parches en componentes de aplicaciones en las pilas tecnológicas en uso. Asegurar que los procesos incluyan calendarios regulares para aplicar actualizaciones de proveedores, alineados con los calendarios de actualización de proveedores (p. ej., Microsoft Patch Tuesday). Para software desarrollado por la organización, entregar versiones a clientes y soluciones gestionadas por la organización de forma regular (p. ej., mensualmente), independientemente de si se incluyen nuevas funcionalidades.
+
+  Crear directrices para priorizar la aplicación de parches de componentes, reflejando su tolerancia al riesgo y objetivos de gestión. Considerar factores operacionales (p. ej., criticidad de la aplicación, gravedad de las vulnerabilidades abordadas) para determinar prioridades en las pruebas y aplicación de parches.
+
+  En caso de recibir una notificación de una vulnerabilidad crítica en un componente para la que aún no existe parche disponible, clasificar y gestionar la situación como un problema de gestión del riesgo (p. ej., implementar controles compensatorios, obtener aceptación del riesgo del cliente o deshabilitar aplicaciones/funcionalidades afectadas).
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

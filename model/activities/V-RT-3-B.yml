@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 27a14a265c864eb790781cd1e2bf843b
+
+#Link to the practice level that this activity belongs to
+level: 812abdd0a2b54366a497919f8463911a
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d975bb1ce1dd4d61a6039b0a4a05926e
+
+#The title of this activity
+title: Realizar pruebas de estrés de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia de la resiliencia frente a ataques de denegación de servicio
+
+#A one sentence description of the activity
+shortDescription: Pruebas de denegación de servicio y estrés de seguridad.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Las aplicaciones son particularmente susceptibles a ataques de denegación de servicio. Realiza pruebas de denegación de servicio y estrés de seguridad contra ellas en condiciones controladas, preferiblemente en entornos de aceptación de aplicaciones.
+
+  Las herramientas de pruebas de carga generan tráfico sintético, permitiéndote probar el rendimiento de la aplicación bajo carga pesada. Una prueba importante es cuántas solicitudes por segundo puede procesar una aplicación mientras se mantiene dentro de sus requisitos de rendimiento. Realizar pruebas desde una única dirección IP sigue siendo útil ya que proporciona una indicación de cuántas solicitudes debe generar un atacante para impactar la aplicación.
+
+  Los ataques de denegación de servicio típicamente resultan en inanición o agotamiento de recursos de la aplicación. Para determinar si algún recurso puede utilizarse para crear una denegación de servicio, analiza cada recurso de la aplicación para ver cómo puede agotarse. Prioriza las acciones que puede realizar un usuario no autenticado. Complementa las pruebas globales de denegación de servicio con pruebas de estrés de seguridad para realizar acciones o crear condiciones que causen retrasos, interrupciones o fallos de la aplicación en pruebas.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes: |
+  He eliminado referencias a herramientas específicas y una explicación detallada de pruebas de denegación de servicio. Todos estos elementos pueden añadirse a las notas de orientación.
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

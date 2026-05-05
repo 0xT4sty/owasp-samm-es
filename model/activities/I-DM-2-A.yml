@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a5b57fc5fa0441b7b23f599b506c5752
+
+#Link to the practice level that this activity belongs to
+level: b55c7a41eba747678a65651f5ccacaf2
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 2bf0e192a904444b8a2f38c33256e80a
+
+#The title of this activity
+title: Clasificar y hacer seguimiento de defectos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Clasificación coherente de defectos de seguridad con expectativas claras sobre su gestión
+
+#A one sentence description of the activity
+shortDescription: Clasificar todos los defectos de seguridad en toda la organización de manera coherente y definir SLAs para clases de severidad particulares.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Introduzca y aplique una metodología de clasificación bien definida para sus defectos de seguridad de forma coherente en toda la organización, basándose en la probabilidad e impacto esperado de que el defecto sea explotado. Esto le permitirá identificar aplicaciones que requieren mayor atención e inversión. En caso de que no almacene la información sobre defectos de seguridad de forma centralizada, asegúrese de que aún pueda extraer fácilmente la información de todas las fuentes y obtener una visión general de los "puntos calientes" que requieren su atención.
+
+  Introduzca SLAs para la corrección oportuna de defectos de seguridad según su clasificación de criticidad y supervise centralmente e informe regularmente sobre incumplimientos de SLAs. Defina un proceso para casos en los que no sea viable o económico reparar un defecto dentro del tiempo definido por los SLAs. Esto debe garantizar al menos que todas las partes interesadas relevantes tengan una comprensión sólida del riesgo impuesto. Si es adecuado, implemente controles compensatorios para estos casos.
+
+  Aunque no tenga SLAs formales para la corrección de defectos de severidad baja, asegúrese de que los equipos responsables sigan recibiendo una visión general regular de los problemas que afectan a sus aplicaciones y comprendan cómo los problemas particulares se afectan o amplifican entre sí.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Ingeniero de Seguridad
+- Oficial de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

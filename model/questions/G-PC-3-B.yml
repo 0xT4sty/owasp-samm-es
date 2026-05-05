@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: e7ba346fabdc44beb47e2c67c14a6726
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: e0fcc49a200847eab218c04e2c80490a
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 6a81ec4bcd1f43de95b91a7f50a40244
+
+#One-sentence description of the criterium
+text: ¿Reportas regularmente sobre el cumplimiento de las obligaciones de cumplimiento externas y utilizas esa información para guiar los esfuerzos de cierre de brechas de cumplimiento?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Has establecido métricas de cumplimiento bien definidas
+- Mides e informas regularmente sobre las métricas de cumplimiento de las aplicaciones
+- Los interesados utilizan la información del estado de cumplimiento reportada para identificar brechas de cumplimiento y priorizar los esfuerzos de remediación de brechas
+type: Question

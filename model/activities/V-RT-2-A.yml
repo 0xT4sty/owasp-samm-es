@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: efb5d1f275504173899da345ef5bbe8e
+
+#Link to the practice level that this activity belongs to
+level: 3e6e9a2b696e48018830b44fa96f98b5
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 9951bda24b624cc684a2851f9d56c5d8
+
+#The title of this activity
+title: Definir y ejecutar casos de prueba de seguridad basados en requisitos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Integración de requisitos de seguridad en escenarios de prueba
+
+#A one sentence description of the activity
+shortDescription: Derivar casos de prueba a partir de requisitos de seguridad conocidos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  A partir de los requisitos de seguridad, identificar e implementar un conjunto de casos de prueba de seguridad para verificar que el software funciona correctamente. Para tener un programa de pruebas exitoso, debe conocer los objetivos de prueba, especificados por los requisitos de seguridad.
+
+  Derivar casos de prueba de seguridad para las aplicaciones en alcance a partir de los requisitos de seguridad creados como parte de la práctica de seguridad "Requisitos de Seguridad" de SAMM. Para validar requisitos de seguridad mediante pruebas de seguridad, los requisitos de seguridad están orientados a funciones y destacan la funcionalidad esperada (el qué) y, implícitamente, la implementación (el cómo). Estos requisitos también se denominan "requisitos positivos", ya que establecen la funcionalidad esperada que puede validarse mediante pruebas de seguridad. Los ejemplos de requisitos positivos incluyen "la aplicación bloqueará al usuario después de seis intentos de inicio de sesión fallidos" o "las contraseñas deben tener un mínimo de seis caracteres alfanuméricos". La validación de requisitos positivos consiste en afirmar la funcionalidad esperada. Puede hacerlo recreando las condiciones de prueba y ejecutando la prueba según entradas predefinidas. Mostrar los resultados como una condición de fallo o aprobado.
+
+  A menudo, es más efectivo utilizar el tiempo del equipo del proyecto para construir casos de prueba específicos de la aplicación, y usar recursos disponibles públicamente o bases de conocimiento adquiridas para seleccionar casos de prueba generales aplicables para seguridad. El personal relevante de desarrollo, seguridad y garantía de calidad revisa los casos de prueba candidatos en cuanto a aplicabilidad, eficacia y viabilidad. Derivar los casos de prueba durante la fase de requisitos y/o diseño de la funcionalidad. La prueba de los requisitos de seguridad forma parte de la prueba funcional del software.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 91086153b98b46928e36dd031b27bdc2   #D-SR-1-A
+
+#Type Classification of the Document
+type: Activity

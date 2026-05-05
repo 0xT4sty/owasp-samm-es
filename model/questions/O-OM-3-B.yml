@@ -1,0 +1,25 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 8ab46d242edd413d99a6c1991aef2416
+
+#This question uses Answer Set L
+answerSet: c1d15e1f5c8946d381f508db29b26473
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 54ad3e4182844623b3290901c1a1932d
+
+#Text of the question presented to the user
+text: ¿Evalúas regularmente el estado del ciclo de vida y el estado del soporte de cada activo de software y componente de infraestructura subyacente, y estimas su fin de vida?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criteria
+quality:
+- Tu proceso de gestión del fin de vida está acordado
+- Informas a clientes y grupos de usuarios sobre los calendarios de productos para prevenir interrupciones del servicio o soporte
+- Revisas el proceso al menos anualmente
+type: Question

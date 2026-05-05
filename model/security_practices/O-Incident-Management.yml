@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice - Incident Management
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 942d679b0c9e41909f8bde728fdb1259
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: c13aa12c13d04362a3ca3385a8c580ee
+
+#Official name of this practice
+name: Gestión de Incidentes
+
+#Abbreviation of this practice
+shortName: IM
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica aborda las actividades realizadas para mejorar la detección de la organización y la respuesta a incidentes de seguridad.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  Una vez que su organización tiene aplicaciones en operación, es probable que se enfrente a incidentes de seguridad. En este modelo, definimos un incidente de seguridad como una brecha, o la amenaza de una brecha inminente, de al menos uno de los objetivos de seguridad de un activo, ya sea debido a un comportamiento malicioso o negligente. Algunos ejemplos de incidentes de seguridad podrían incluir: un ataque de denegación de servicio (DoS) exitoso contra una aplicación en la nube, un usuario de la aplicación accediendo a datos privados de otro abusando de una vulnerabilidad de seguridad, o un atacante modificando el código fuente de la aplicación. La práctica de Gestión de Incidentes (IM) se centra en abordar estos en su organización.
+
+  Históricamente, muchos incidentes de seguridad han sido detectados meses, o incluso años, después de la brecha inicial. Durante el "tiempo de permanencia" antes de que se detecte un incidente, puede ocurrir daño significativo, aumentando la dificultad de recuperación. Nuestro primer flujo de actividades, Detección de Incidentes, se centra en disminuir ese tiempo de permanencia.
+
+  Una vez que ha identificado que está sufriendo un incidente de seguridad, es esencial responder de manera disciplinada y exhaustiva para limitar el daño y volver a las operaciones normales de la manera más eficiente posible. Este es el enfoque de nuestro segundo flujo.
+
+#The relative order of this practice in the business function
+order: 1
+
+#Who's the "owner" of this practice
+assignee: John DiLeo
+
+#Indication of progress to keep track of overall status
+progress: 80
+
+#Type Classification of the Document
+type: Practice

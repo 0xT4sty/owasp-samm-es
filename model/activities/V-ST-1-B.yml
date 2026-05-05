@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8a64c7b0b35a458ea436260d5e414dfa
+
+#Link to the practice level that this activity belongs to
+level: d6cefe3e63d149299fb088010c24778b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: b3b20a75740c4880a21ad9aa0c1298c7
+
+#The title of this activity
+title: Realizar pruebas manuales de componentes de aplicación de alto riesgo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección de vulnerabilidades identificables manualmente en componentes críticos
+
+#A one sentence description of the activity
+shortDescription: Realizar pruebas manuales de seguridad en componentes de alto riesgo.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Realizar pruebas manuales de seguridad selectivas, posiblemente utilizando una combinación de herramientas de análisis estático y dinámico para guiar o enfocar la revisión, con el fin de analizar más exhaustivamente partes de la aplicación, como lo haría un atacante. Las herramientas automatizadas son eficaces para encontrar diversos tipos de vulnerabilidades, pero nunca pueden reemplazar la revisión manual experta.
+
+  Las vulnerabilidades a nivel de código en partes críticas de seguridad del software pueden tener un impacto dramáticamente aumentado, por lo que los equipos de proyecto revisan los módulos de alto riesgo para detectar vulnerabilidades comunes. Entre los ejemplos comunes de funcionalidad de alto riesgo se incluyen módulos de autenticación, puntos de aplicación del control de acceso, esquemas de gestión de sesiones, interfaces externas, y validadores de entrada y analizadores de datos. Los equipos pueden combinar métricas a nivel de código y escaneos automatizados enfocados para determinar dónde concentrar mejor sus esfuerzos. En la práctica, la actividad puede tomar muchas formas, incluyendo programación en parejas y revisión por pares, "impulsos" de seguridad con límite de tiempo que involucren a todo el equipo de desarrollo, o revisiones independientes espontáneas por miembros de un grupo especializado en seguridad.
+
+  Durante los ciclos de desarrollo en los que se modifica y revisa el código de alto riesgo, los gestores de desarrollo clasifican los hallazgos y priorizan la remediación adecuadamente con aportación de otros interesados del proyecto.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 93dff7be5f954f8d87d24f4261002508   #I-DM-1-A
+
+#Type Classification of the Document
+type: Activity

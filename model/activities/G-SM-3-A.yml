@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 94bb47791e3d462cbf5f71ebb1a1327a
+
+#Link to the practice level that this activity belongs to
+level: 420074f071fb4ab6b6ee6ef44c4f4f1c
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: e092ac0ccb8c4fccb6cd662f974dc107
+
+#The title of this activity
+title: Alinear estrategias de seguridad y negocio
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Alineación continua del programa de seguridad de aplicaciones con los objetivos empresariales de la organización
+
+#A one sentence description of the activity
+shortDescription: Alinear el programa de seguridad de aplicaciones para apoyar el crecimiento de la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Revisa el plan de seguridad de aplicaciones periódicamente para garantizar su aplicabilidad continua y el apoyo a las necesidades en evolución y crecimiento futuro de la organización. Para ello, repites los pasos de los dos primeros niveles de madurez de esta Práctica de Seguridad al menos anualmente. El objetivo es que el plan siempre apoye las necesidades presentes y futuras de la organización, lo que garantiza que el programa esté alineado con el negocio.
+
+  Además de revisar los impulsores empresariales, la organización supervisa estrechamente el éxito de la implementación de cada uno de los hitos del plan de ruta. Evalúas el éxito de los hitos basándote en una amplia gama de criterios, incluyendo la integridad y eficiencia de la implementación, consideraciones presupuestarias e impactos culturales o cambios resultantes de la iniciativa. Revisas los hitos no alcanzados o insatisfactorios y evalúas posibles cambios en el programa general.
+
+  La organización desarrolla paneles de control y métricas para la dirección y los equipos responsables del desarrollo de software, con el fin de supervisar la implementación del plan de ruta. Estos paneles de control son lo suficientemente detallados para identificar proyectos e iniciativas individuales y proporcionar una comprensión clara de si el programa tiene éxito y está alineado con las necesidades de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

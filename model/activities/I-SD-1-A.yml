@@ -1,0 +1,52 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9ec70d6f7ddb4cb6b37928f9994c6049
+
+#Link to the practice level that this activity belongs to
+level: 5015427608de428cba3c324772fb4191
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 994bcac2bb7c4cc59a0faa365a0b58a0
+
+#The title of this activity
+title: Utilizar un proceso de despliegue repetible
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Riesgo limitado de error humano durante el proceso de despliegue, minimizando problemas de seguridad
+
+#A one sentence description of the activity
+shortDescription: Formalizar el proceso de despliegue y asegurar las herramientas y procesos utilizados.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Definir el proceso de despliegue en todas las etapas, dividiéndolo en un conjunto de instrucciones claras para ser seguidas por una persona o por herramientas automatizadas. La definición del proceso de despliegue debe describir el proceso completo de extremo a extremo para que pueda seguirse de forma coherente cada vez y producir el mismo resultado. La definición se almacena de forma centralizada y es accesible a todo el personal relevante. No almacenes ni distribuyas múltiples copias, algunas de las cuales podrían quedar obsoletas.
+
+  Desplega aplicaciones a producción utilizando un proceso automatizado, o manualmente por personal distinto a los desarrolladores. Asegúrate de que los desarrolladores no necesiten acceso directo al entorno de producción para el despliegue de aplicaciones.
+
+  Revisa cualquier herramienta de despliegue, asegurándote de que están mantenidas activamente por los proveedores y actualizadas con parches de seguridad. Refuerza la configuración de cada herramienta para que esté alineada con las directrices del proveedor y las mejores prácticas de la industria. Dado que la mayoría de estas herramientas requieren acceso al entorno de producción, su seguridad es extremadamente crítica. Asegura la integridad de las herramientas y los flujos de trabajo que siguen, y configura las reglas de acceso a estas herramientas de acuerdo con el principio de mínimo privilegio.
+
+  Asegúrate de que el personal con acceso al entorno de producción realice al menos un nivel mínimo de capacitación o certificación para garantizar su competencia en este aspecto.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: PD.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Administrador
+- Ingeniero de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

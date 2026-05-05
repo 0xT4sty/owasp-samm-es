@@ -1,0 +1,45 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2919e1f19aec4f018da94a3e8733f37d
+
+#Link to the practice level that this activity belongs to
+level: 2a29c1f7d6954785b8d42d637a752f94
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 38932fe4024e4ec89646a82e0b4e651e
+
+#The title of this activity
+title: Estandarizar requisitos de política y cumplimiento normativo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión común de cómo alcanzar el cumplimiento normativo con respecto a los impulsores de cumplimiento externo para los equipos de producto
+
+#A one sentence description of the activity
+shortDescription: Publicar requisitos de aplicación específicos de cumplimiento normativo y guía de pruebas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar una biblioteca de requisitos de aplicación y scripts de prueba para establecer y verificar el cumplimiento normativo de las aplicaciones. Algunos de estos están vinculados a requisitos de cumplimiento individual como PCI o GDPR, mientras que otros son más generales por naturaleza y abordan requisitos de cumplimiento global como ISO. La biblioteca está disponible para todos los equipos de desarrollo de aplicaciones. Incluye guía para determinar todos los requisitos aplicables, considerando opciones para reducir la carga de cumplimiento y el alcance. Implementar un proceso para reevaluar periódicamente los requisitos de cumplimiento de cada aplicación. La reevaluación incluye revisar toda la funcionalidad de la aplicación y las oportunidades para reducir el alcance a fin de disminuir el costo general del cumplimiento normativo.
+
+  Los requisitos incluyen suficiente información para que los desarrolladores comprendan los requisitos funcionales y no funcionales de las diferentes obligaciones de cumplimiento. Incluyen referencias a políticas y estándares, y proporcionan referencias explícitas a normativas. Si hay preguntas sobre la implementación de un requisito particular, el texto original de la normativa puede ayudar a interpretar la intención con mayor precisión. Cada requisito incluye un conjunto de scripts de prueba para verificar el cumplimiento normativo. Además de ayudar a aseguramiento de calidad con la verificación de cumplimiento, estos pueden ayudar a aclarar requisitos de cumplimiento para desarrolladores y hacer el proceso de cumplimiento transparente. Los requisitos tienen un formato que permite importarlos en repositorios de requisitos individuales, aclarando aún más los requisitos de cumplimiento para desarrolladores y asegurando que el proceso de lograr cumplimiento sea completamente transparente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

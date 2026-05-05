@@ -1,0 +1,52 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8a870a9b26724b4ba0dff177028b474a
+
+#Link to the practice level that this activity belongs to
+level: 46f16450b23d4c29a5cf19b056c2636e
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: bcc960e835aa4ad58a9d39a272cbf6f1
+
+#The title of this activity
+title: Automatizar el proceso de compilación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Proceso de compilación eficiente con herramientas de seguridad integradas
+
+#A one sentence description of the activity
+shortDescription: Automatiza tu canalización de compilación y asegura las herramientas utilizadas. Añade controles de seguridad en la canalización de compilación.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Automatiza el proceso de compilación para que las compilaciones se puedan ejecutar de forma consistente en cualquier momento. El proceso de compilación típicamente no debería requerir intervención manual, reduciendo aún más la probabilidad de errores humanos.
+
+  El uso de un sistema automatizado aumenta la dependencia de la seguridad de las herramientas de compilación y hace que el endurecimiento y el mantenimiento del conjunto de herramientas sean aún más críticos. Presta especial atención a las interfaces de esas herramientas, como los portales basados en web y cómo pueden asegurarse. La exposición de una herramienta de compilación a la red podría permitir que un actor malicioso manipule la integridad del proceso. Esto podría, por ejemplo, permitir que código malicioso se integre en el software.
+
+  El proceso automatizado puede requerir acceso a credenciales y secretos necesarios para compilar el software, como el certificado de firma de código o el acceso a repositorios. Maneja estos con cuidado. Firma los artefactos generados utilizando un certificado que identifique a la organización o unidad de negocio que lo construyó, para que puedas verificar su integridad.
+
+  Finalmente, añade controles de seguridad automatizados apropiados (p. ej. usando herramientas SAST) en la canalización para aprovechar la automatización en beneficio de la seguridad.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Desarrollador
+- Ingeniero de Seguridad
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,24 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: f692ee8f87c1499681490cc1647c0df4
+
+#This question uses Answer Set E
+answerSet: d096060a4d864133afcbdd1397b95827
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 91bd2bdc1c734d8dbffc30e37158ab00
+
+#Text of the question presented to the user
+text: ¿Dispones de un equipo dedicado de respuesta ante incidentes disponible?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criteria
+quality:
+- El equipo realiza un Análisis de Causa Raíz para todos los incidentes de seguridad a menos que exista una razón específica para no hacerlo
+- Revisas y actualizas el proceso de respuesta al menos anualmente
+type: Question

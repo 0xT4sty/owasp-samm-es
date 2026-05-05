@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 17c90203f8354c3594eea22759e375a9
+
+#Link to the practice level that this activity belongs to
+level: 21a59897dbeb4d7fa4603a0f24362c2b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 2f63f92c414546b58d035ece110d479f
+
+#The title of this activity
+title: Revisión periódica de perfiles de riesgo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Actualización oportuna de la clasificación de la aplicación en caso de cambios
+
+#A one sentence description of the activity
+shortDescription: Revisa periódicamente los perfiles de riesgo de las aplicaciones en intervalos regulares para garantizar la precisión y reflejar el estado actual.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  La cartera de aplicaciones de una organización cambia, así como las condiciones y restricciones en las que vive una aplicación (por ejemplo, impulsadas por la estrategia empresarial). Revisa periódicamente el inventario de riesgos para garantizar la corrección de las evaluaciones de riesgos de las diferentes aplicaciones.
+
+  Realiza una revisión periódica a nivel empresarial. Además, a medida que tu empresa madura en garantía de software, estimula a los equipos a cuestionar continuamente qué cambios en las condiciones podrían impactar el perfil de riesgo. Por ejemplo, una aplicación interna podría exponerse a internet por una decisión empresarial. Esto debería llevar a los equipos a reejecutar la evaluación de riesgos y actualizar el perfil de riesgo de la aplicación en consecuencia.
+
+  En una implementación madura de esta práctica, capacita y actualiza continuamente a los equipos sobre lecciones aprendidas y mejores prácticas de estas evaluaciones de riesgos. Esto conlleva a una mejor ejecución y una representación más precisa del perfil de riesgo de la aplicación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

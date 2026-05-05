@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8c1dcd10821f4f2baed52fdc83d93cf6
+
+#Link to the practice level that this activity belongs to
+level: 3d035b6df77f4ee69577c9b4c9d64891
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 2b01696356ed4652accf093f6c6a47ee
+
+#The title of this activity
+title: Realizar evaluaciones de proveedores
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia de las prácticas de seguridad de tus proveedores de software
+
+#A one sentence description of the activity
+shortDescription: Evalúa al proveedor en función de los requisitos de seguridad de la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Las competencias y hábitos de seguridad de los proveedores externos implicados en el desarrollo de tu software pueden tener un impacto significativo en la postura de seguridad del producto final. Por consiguiente, es importante conocer y evaluar a tus proveedores en este aspecto.
+
+  Realiza una evaluación de proveedores para comprender las fortalezas y debilidades de tus proveedores. Utiliza una lista de verificación básica o realiza entrevistas para revisar sus prácticas y entregas típicas. Esto te da una idea de cómo se organizan y elementos para evaluar si necesitas tomar medidas adicionales para mitigar riesgos potenciales. Idealmente, habla con diferentes roles en la organización, o incluso establece una pequeña evaluación de madurez para este fin. Los proveedores sólidos ejecutarán su propio programa de garantía de software y serán capaces de responder la mayoría de tus preguntas. Si los proveedores tienen competencias débiles en seguridad del software, discute con ellos cómo y en qué medida planean trabajar en esto y evalúa si es suficiente para tu organización. Un proveedor de software podría estar trabajando en un proyecto de bajo riesgo, pero esto podría cambiar.
+
+  Es importante que tus proveedores comprendan y se alineen con el apetito de riesgo y sean capaces de cumplir tus requisitos en este área. Haz explícito lo que esperas de ellos y discútelo claramente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

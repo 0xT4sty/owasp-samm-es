@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Data Protection, Level 3
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9c6bf45a97ae4149a44c4a5d97ea6a40
+
+#Link to the practice level that this activity belongs to
+level: 2a059c7d07c34b9897e49e6295501608
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: cd80066899014962a37af7ab34c83003
+
+#The title of this activity
+title: Responder a brechas de datos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Cumplimiento técnicamente reforzado de su política de protección de datos
+
+#A one sentence description of the activity
+shortDescription: Automatizar la detección de incumplimiento de políticas y auditar el cumplimiento periódicamente. Revisar y actualizar regularmente el catálogo de datos y la política de protección de datos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Las actividades en este nivel de madurez se centran en automatizar la protección de datos, reduciendo su dependencia del esfuerzo humano para evaluar y gestionar el cumplimiento de políticas. Se enfatiza en mecanismos de retroalimentación y revisiones proactivas, para identificar y actuar sobre oportunidades de mejora de procesos.
+
+  Implementar controles técnicos para reforzar el cumplimiento de su Política de Protección de Datos e implementar monitorización para detectar intentos o violaciones reales. Puede utilizar una variedad de herramientas disponibles para prevención de pérdida de datos, control de acceso y seguimiento, o detección de comportamientos anómalos.
+
+  Auditar regularmente el cumplimiento con controles administrativos establecidos, y supervisar de cerca el rendimiento y la operación de mecanismos automatizados, incluyendo copias de seguridad y eliminaciones de registros. Las herramientas de monitorización detectan y reportan rápidamente fallos en la automatización, permitiéndole tomar acciones correctivas oportunas.
+
+  Revisar y actualizar regularmente el catálogo de datos para mantener su reflejo preciso del panorama de datos. Las revisiones y actualizaciones regulares de procesos y procedimientos mantienen su alineación con sus políticas y prioridades.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

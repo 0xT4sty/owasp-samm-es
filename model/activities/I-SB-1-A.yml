@@ -1,0 +1,54 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8a870a9b26724b4ba0dff177028b474a
+
+#Link to the practice level that this activity belongs to
+level: b29ab542cc674901a19cf5f3c0c4be18
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: bf536a9305134a769adbd414652054ee
+
+#The title of this activity
+title: Definir un proceso de compilación coherente
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Riesgo limitado de error humano durante el proceso de compilación, minimizando problemas de seguridad
+
+#A one sentence description of the activity
+shortDescription: Crear una definición formal del proceso de compilación para que sea coherente y repetible.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Definir el proceso de compilación, desglosándolo en un conjunto de instrucciones claras que debe seguir una persona o una herramienta automatizada. La definición del proceso de compilación describe el proceso completo de principio a fin para que la persona o herramienta pueda seguirlo de manera coherente cada vez y producir el mismo resultado. La definición se almacena de forma centralizada y es accesible para cualquier herramienta o persona. Evita almacenar múltiples copias ya que pueden quedar desalineadas y obsoletas.
+
+  La definición del proceso no incluye ningún secreto (considerando específicamente los necesarios durante el proceso de compilación).
+
+  Revisa cualquier herramienta de compilación, asegurándote de que sean mantenidas activamente por proveedores y estén actualizadas con parches de seguridad. Refuerza la configuración de cada herramienta de modo que esté alineada con las directrices de proveedores y las mejores prácticas de la industria.
+
+  Determina un valor para cada artefacto generado que pueda utilizarse posteriormente para verificar su integridad, como una firma o un hash. Protege este valor y, si el artefacto está firmado, el certificado privado de firma.
+
+  Asegúrate de que las herramientas de compilación se parchan rutinariamente y se endurecen adecuadamente.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Desarrollador
+- Ingeniero de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

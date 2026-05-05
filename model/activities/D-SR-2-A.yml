@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 7fb68bc660774b9080963c17761529a2
+
+#Link to the practice level that this activity belongs to
+level: 1a55b2c4666f4336a3f5c12c5bb4a1e9
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 1cc77725cb2349f394477838668f6184
+
+#The title of this activity
+title: Estandarizar e integrar requisitos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Alineación de los requisitos de seguridad con otros tipos de requisitos
+
+#A one sentence description of the activity
+shortDescription: Los requisitos de seguridad estructurados están disponibles y son utilizados por los equipos de desarrollo.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Los requisitos de seguridad pueden proceder de otras fuentes, incluidas políticas y legislación, problemas conocidos dentro de la aplicación e inteligencia derivada de métricas y retroalimentación. En este nivel, debe lograrse una elicitación más sistemática de requisitos de seguridad mediante el análisis de diferentes fuentes de tales requisitos. Asegúrate de que se reciba la entrada apropiada de estas fuentes para ayudar a la elicitación de requisitos. Por ejemplo, organiza entrevistas o sesiones de lluvia de ideas (por ejemplo, en caso de política y legislación), analiza registros históricos o sistemas de vulnerabilidades.
+
+  Utiliza una notación estructurada de requisitos de seguridad en todas las aplicaciones y un formalismo apropiado que se integre bien con la forma en que especificas otros requisitos (funcionales) del proyecto. Esto podría significar, por ejemplo, extender documentos de análisis, escribir historias de usuario, etc.
+
+  Cuando se especifican los requisitos, es importante asegurar que estos requisitos se tengan en cuenta durante el desarrollo del producto. Establece un mecanismo para estimular u obligar a los equipos del proyecto a cumplir estos requisitos en el producto. Por ejemplo, anota los requisitos con prioridades o influye en el tratamiento de requisitos para garantizar un apetito de seguridad suficiente (equilibrándolo frente a otros requisitos no funcionales).
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

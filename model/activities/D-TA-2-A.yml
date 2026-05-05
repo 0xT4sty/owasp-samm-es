@@ -1,0 +1,52 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 17c90203f8354c3594eea22759e375a9
+
+#Link to the practice level that this activity belongs to
+level: e5b6dc4f907c4986b8ba7923303cd665
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 529d528265c94447954a57f5be425f54
+
+#The title of this activity
+title: Perfiles de riesgo del inventario
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión sólida del nivel de riesgo de su cartera de aplicaciones
+
+#A one sentence description of the activity
+shortDescription: Comprenda el riesgo de todas las aplicaciones de la organización centralizando el inventario de perfiles de riesgo para las partes interesadas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  El objetivo de esta actividad es comprender exhaustivamente el nivel de riesgo de todas las aplicaciones dentro de la organización, para enfocar el esfuerzo de sus actividades de garantía de software donde realmente importa.
+
+  Desde la perspectiva de la evaluación de amenazas, el conjunto básico de preguntas no es suficiente para evaluar exhaustivamente el riesgo de todas las aplicaciones. Cree una forma extensa y estandarizada de evaluar el riesgo de la aplicación, incluyendo su impacto en la seguridad de la información (confidencialidad, integridad y disponibilidad de datos). Además de la seguridad, también desea evaluar el riesgo de privacidad de la aplicación. Comprenda los datos que procesa la aplicación y qué posibles violaciones de privacidad son relevantes. Finalmente, estudie el impacto que esta aplicación tiene en otras aplicaciones dentro de la organización (por ejemplo, la aplicación podría estar modificando datos que se consideraban de solo lectura en otro contexto). Evalúe todas las aplicaciones dentro de la organización, incluyendo todas las existentes y heredadas.
+
+  Aproveche el análisis de impacto empresarial para cuantificar y clasificar el riesgo de la aplicación. Un esquema cualitativo simple (como alto/medio/bajo) no es suficiente para gestionar y comparar eficazmente las aplicaciones a nivel empresarial.
+
+  Basándose en esta información, los Oficiales de Seguridad aprovechan la clasificación para definir el perfil de riesgo y crear un inventario centralizado de perfiles de riesgo y gestionar la rendición de cuentas. Este inventario proporciona a los Propietarios de Producto, Gerentes y otras partes interesadas de la organización una visión alineada del nivel de riesgo de una aplicación para asignar la prioridad apropiada a las actividades relacionadas con la seguridad.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- ef0b56870b734b13868697017a9b605e   #G-SM-1-A
+
+#Type Classification of the Document
+type: Activity

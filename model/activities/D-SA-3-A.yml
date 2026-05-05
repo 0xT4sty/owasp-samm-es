@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 253b012094cf4e0988e08fd22609227d
+
+#Link to the practice level that this activity belongs to
+level: 9d1e469966124c0fa80d1bc2fc223a0a
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: aa962032982a4d53bd34cd8771558df1
+
+#The title of this activity
+title: Construir arquitecturas de referencia
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Transparencia total de la calidad y usabilidad de las soluciones de seguridad proporcionadas centralmente
+
+#A one sentence description of the activity
+shortDescription: Las arquitecturas de referencia se utilizan y se evalúan continuamente para su adopción y adecuación.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Construir un conjunto de arquitecturas de referencia que seleccionen y combinen un conjunto verificado de componentes de seguridad para garantizar un diseño adecuado de la seguridad. Las plataformas de referencia ofrecen ventajas en términos de acortamiento de auditorías y revisiones relacionadas con la seguridad, aumento de la eficiencia en el desarrollo y reducción de la sobrecarga de mantenimiento. Mantener y mejorar continuamente la arquitectura de referencia en función de nuevas perspectivas en la organización y dentro de la comunidad. Involucrar a arquitectos, desarrolladores senior y otros interesados técnicos en el diseño y creación de plataformas de referencia. Después de su creación, los equipos mantienen soporte continuo y actualizaciones.
+
+  Las arquitecturas de referencia pueden materializarse en un conjunto de bibliotecas de software y herramientas sobre las cuales los equipos de proyectos construyen su software. Sirven como punto de partida que estandariza el enfoque de seguridad dirigido por configuración y seguridad por defecto. Puede arrancar el marco seleccionando un proyecto particular al inicio del ciclo de vida y teniendo personal experto en seguridad trabajar con ellos para construir la funcionalidad de seguridad de forma genérica de modo que pueda extraerse del proyecto y utilizarse en otros lugares de la organización.
+
+  Monitorizar continuamente las debilidades o brechas en el conjunto de soluciones de seguridad disponibles en su organización en el contexto de discusiones sobre arquitectura, desarrollo u operaciones. Esto sirve como entrada para mejorar la adecuación y eficacia de las arquitecturas de referencia que tiene implementadas.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

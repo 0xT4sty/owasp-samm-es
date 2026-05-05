@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Decom/Legacy, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a0d2ec4c6daa43369c07644b8745a7bd
+
+#Link to the practice level that this activity belongs to
+level: 76f8a2e68065467ba9bd2b5ac625490b
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 60d7a0a61dd142d5a87009bc5b93df56
+
+#The title of this activity
+title: Formalizar el proceso de desmantelamiento
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Proceso de desmantelamiento estandarizado que reduce el riesgo de olvidar componentes
+
+#A one sentence description of the activity
+shortDescription: Desarrollar procesos de desmantelamiento repetibles para sistemas/servicios sin usar y para la migración de dependencias heredadas. Gestionar hojas de ruta de migración heredada para clientes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Como parte del desmantelamiento de un sistema, aplicación o servicio, seguir un proceso establecido para eliminar todas las cuentas, reglas de cortafuegos, datos, etc. relevantes del entorno operacional. Al eliminar estos elementos sin usar de los archivos de configuración, mejora la mantenibilidad de los recursos de infraestructura como código.
+
+  Seguir un proceso consistente para la sustitución o actualización oportuna de aplicaciones de terceros o dependencias de aplicaciones (por ejemplo, sistema operativo, aplicaciones de utilidad, librerías) que han alcanzado el fin de vida útil.
+
+  Colaborar con clientes y grupos de usuarios de sus productos que están en fin de vida o cerca de alcanzarlo, para migrarlos a versiones compatibles de manera oportuna.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

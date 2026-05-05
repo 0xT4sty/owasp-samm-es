@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9a5f26d77f204467bdda7ffa09109d73
+
+#Link to the practice level that this activity belongs to
+level: fc5eb251c6ee4f3db04eb01b62d380ba
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: fed0d75c064c4a979a5b7b98adfdedbf
+
+#The title of this activity
+title: Aplicar gestión del ciclo de vida de secretos de aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Minimización de la posibilidad y detección oportuna del abuso de secretos en producción
+
+#A one sentence description of the activity
+shortDescription: Mejorar el ciclo de vida de los secretos de aplicación mediante su regeneración regular y garantizando su uso adecuado.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Implementar gestión del ciclo de vida para secretos en producción, garantizando la generación de nuevos secretos en la mayor medida posible y para cada instancia de aplicación. El uso de secretos por instancia de aplicación asegura que el comportamiento inesperado de la aplicación pueda rastrearse y analizarse adecuadamente. Las herramientas pueden ayudar a actualizar automática y transparentemente los secretos en todos los lugares relevantes ante un cambio.
+
+  Garantizar que todo acceso a secretos (tanto lectura como escritura) se registre en una infraestructura centralizada. Revisar estos registros regularmente para identificar comportamientos inesperados y realizar un análisis adecuado para comprender por qué sucedió. Incorporar problemas y causas raíz en la práctica de gestión de defectos para asegurar que la organización resuelva cualquier situación inaceptable.
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Administrador
+- Ingeniero de Seguridad
+notes: Ninguna
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

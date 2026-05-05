@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2919e1f19aec4f018da94a3e8733f37d
+
+#Link to the practice level that this activity belongs to
+level: 437d447b3f11427592e938dbde53c7da
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 852c76292e8a41de92205b31cb3f4e49
+
+#The title of this activity
+title: Identificar requisitos de cumplimiento normativo
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Políticas y estándares de seguridad alineados con impulsores de cumplimiento normativo externo
+
+#A one sentence description of the activity
+shortDescription: Identificar impulsores y requisitos de cumplimiento normativo de terceros y mapearlos a políticas y estándares existentes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Crear una lista exhaustiva de todos los requisitos de cumplimiento normativo, incluyendo cualquier factor desencadenante que pueda ayudar a determinar qué aplicaciones están dentro del alcance. Los requisitos de cumplimiento normativo pueden considerarse dentro del alcance en función de factores como la ubicación geográfica, los tipos de datos o las obligaciones contractuales con clientes o socios comerciales. Revisar cada requisito de cumplimiento normativo identificado con los expertos apropiados y el asesoramiento legal, para garantizar que se comprende la obligación. Dado que muchas obligaciones de cumplimiento normativo varían en aplicabilidad según cómo se procesen, almacenen o transmitan los datos en el entorno informático, los impulsores de cumplimiento normativo siempre deben indicar oportunidades para reducir la carga general de cumplimiento normativo cambiando cómo se manejan los datos.
+
+  Evaluar la publicación de una matriz de cumplimiento normativo para ayudar a identificar qué factores podrían poner una aplicación dentro del alcance de un requisito regulatorio específico. La matriz debe indicar qué requisitos de cumplimiento normativo son aplicables a nivel organizacional y no dependen de aplicaciones individuales. La matriz proporciona al menos una comprensión básica de los requisitos de cumplimiento normativo útiles a revisar con respecto a las obligaciones en torno a diferentes aplicaciones.
+
+  Dado que muchos estándares de cumplimiento normativo se centran en prácticas recomendadas de seguridad, muchos requisitos de cumplimiento normativo pueden ser ya parte de la biblioteca de Políticas y Estándares publicada por la organización. Por lo tanto, una vez que revise los requisitos de cumplimiento normativo, mápelos a cualquier política y estándar existente aplicable. Siempre que haya discrepancias, actualice las políticas y estándares para incluir los requisitos de cumplimiento normativo de toda la organización. A continuación, comience a crear estándares específicos de cumplimiento normativo solo aplicables a requisitos de cumplimiento normativo individuales. El objetivo es tener una matriz de cumplimiento normativo que indique qué políticas y estándares tienen información más detallada sobre requisitos de cumplimiento normativo, así como garantizar que las políticas y estándares individuales hagan referencia a los requisitos de cumplimiento normativo aplicables.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 102fdab651834273abd67a3ec27aab05
+
+#Link to the practice level that this activity belongs to
+level: 6291462e1894467d807b913ef7da4beb
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: fb6f258a2e424ee9a919341758222a7a
+
+#The title of this activity
+title: Desarrollar casos de prueba de seguridad específicos de la aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección de vulnerabilidades específicas de la organización fáciles de encontrar
+
+#A one sentence description of the activity
+shortDescription: Emplear automatización de pruebas de seguridad específica de la aplicación.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Aumentar la efectividad de las herramientas de pruebas de seguridad automatizadas ajustándolas y personalizándolas para sus pilas tecnológicas y aplicaciones particulares. Las herramientas de pruebas de seguridad automatizadas tienen dos características importantes: su tasa de falsos positivos, es decir, los errores y vulnerabilidades no existentes que reportan incorrectamente; su tasa de falsos negativos, es decir, errores y vulnerabilidades reales que no detectan. A medida que mejora en el uso de herramientas de pruebas automatizadas, debe procurar minimizar sus tasas de falsos positivos y falsos negativos. Esto maximiza el tiempo que los equipos de desarrollo dedican a revisar y abordar problemas de seguridad reales en sus aplicaciones, y reduce la fricción típicamente asociada con el uso de herramientas de análisis de seguridad automatizadas sin ajustar.
+
+  Comience deshabilitando la compatibilidad de herramientas para tecnologías y marcos que no utiliza y dirigirse a versiones específicas cuando sea posible. Esto aumentará la velocidad de ejecución y reducirá el número de resultados espurios reportados. Confíe en campeones de herramientas de seguridad o equipos de seguridad compartidos para piloto de las herramientas en coordinación con un grupo seleccionado de equipos de desarrollo motivados. Esto identificará probables hallazgos de falsos positivos a ignorar o eliminar de la salida de las herramientas. Identifique problemas de seguridad específicos y antipatrones, y favorezca la mejor herramienta para detectarlos.
+
+  Aproveche las características disponibles de las herramientas para tener en cuenta estilos de codificación específicos de la aplicación y organizacionales, así como estándares técnicos. Muchas herramientas de análisis estático automatizadas permiten a los usuarios escribir sus propias reglas o personalizar reglas de análisis predeterminadas para las interfaces de software específicas en el proyecto bajo prueba para mejorar la precisión y profundidad de cobertura. Por ejemplo, la entrada potencialmente peligrosa (también llamada contaminada) se puede marcar como segura después de fluir a través de un método de sanitización personalizado designado.
+
+  Estratégicamente, es mejor detectar de forma fiable un subconjunto limitado de problemas de seguridad a través de herramientas automatizadas e incrementalmente extender la cobertura que intentar detectar todos los problemas conocidos inmediatamente. Una vez que las herramientas hayan sido suficientemente ajustadas, pueden ponerse a disposición de más equipos de desarrollo. Es importante monitorear continuamente su eficacia percibida entre los equipos de desarrollo. En formas más avanzadas, se pueden adoptar técnicas de aprendizaje automático para identificar y filtrar automáticamente probables falsos positivos a escala.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

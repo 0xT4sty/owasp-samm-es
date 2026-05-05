@@ -1,0 +1,36 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the function, using its unique identifier
+function: 8aa8154b83434e73b3ca8c0e9b654417
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: b2af112859d34cada6ce4cf44d393b94
+
+#Official name of this practice
+name: Construcción Segura
+
+#Abbreviation of this practice
+shortName: SB
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica se centra en crear un proceso de compilación consistente y repetible, y en contabilizar la seguridad de las dependencias de la aplicación.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Construcción Segura (SB) enfatiza la importancia de compilar software de manera estandarizada y repetible, utilizando componentes seguros, incluyendo dependencias de software de terceros.
+
+  El primer flujo se enfoca en eliminar cualquier subjetividad del proceso de compilación mediante la automatización total. Una canalización de compilación automatizada puede incluir comprobaciones de seguridad automatizadas adicionales como SAST y DAST para obtener mayor garantía y detectar regresiones de seguridad tempranamente interrumpiendo la compilación, por ejemplo.
+
+  El segundo flujo reconoce la prevalencia de las dependencias de software en aplicaciones modernas. Su objetivo es identificarlas y realizar un seguimiento de su estado de seguridad para contener el impacto de su inseguridad en una aplicación que de otro modo sería segura. En una forma avanzada, aplica comprobaciones de seguridad similares a las dependencias de software que a la propia aplicación.
+#The relative order of this practice in the business function
+order: 1
+
+#Who's the "owner" of this practice
+assignee: Daniel Kefer
+
+#Indication of progress to keep track of overall status
+progress: 50
+#Type Classification of the Document
+type: Practice

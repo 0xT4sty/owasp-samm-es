@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Data Protection, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 9c6bf45a97ae4149a44c4a5d97ea6a40
+
+#Link to the practice level that this activity belongs to
+level: d0a99f3db27e48aa9b2d6b58a9040f49
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: c16a12399dc94cc889d7e9e66e0ae2a0
+
+#The title of this activity
+title: Organizar protecciones básicas de datos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión de la sensibilidad de los datos procesados con medidas de rápido beneficio derivadas
+
+#A one sentence description of the activity
+shortDescription: Implementar prácticas básicas de protección de datos.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Comprender los tipos y la sensibilidad de los datos almacenados y procesados por sus aplicaciones, y mantener conciencia sobre el destino de los datos procesados (por ejemplo, copias de seguridad, intercambio con socios externos). En este nivel de madurez, la información recopilada puede capturarse en formatos variados y en diferentes ubicaciones; no se asume la existencia de un catálogo de datos en toda la organización. Proteger y gestionar todos los datos asociados a una aplicación determinada de acuerdo con los requisitos de protección aplicables a los datos más sensibles almacenados y procesados.
+
+  Implementar controles básicos para prevenir la propagación de datos sensibles sin sanitizar desde entornos de producción a entornos inferiores. Al garantizar que los datos de producción sin sanitizar nunca se propaguen a entornos inferiores (no productivos), puede enfocar las políticas y actividades de protección de datos en la producción.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

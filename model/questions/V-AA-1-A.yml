@@ -1,0 +1,26 @@
+# ===========================================================
+# OWASP SAMM2 Coverage Question template/sample
+# ===========================================================
+#Link to the activity that this question helps measure
+activity: 0f611af10f974da497e7f3defe0c4f12
+
+#Link to the answer set that contains the potential answers for this question
+answerSet: f77bd45a28c8493dbba6e53b2eafa20f
+
+#Unique identifier (GUID) used to refer to this maturity level.
+#Please generate another identifier for your specific maturity level.
+id: 2da7acf355814b75ab971fec36048f11
+
+#One-sentence description of the criterium
+text: ¿Revisa la arquitectura de la aplicación para verificar objetivos clave de seguridad de manera ad-hoc?
+
+#Order of this question for the activity (in case there would be multiple)
+order: 1
+
+#Qualifying Criterion
+quality:
+- Dispone de un modelo acordado de la arquitectura general del software
+- Incluye componentes, interfaces e integraciones en el modelo de arquitectura
+- Verifica el aprovisionamiento correcto de mecanismos generales de seguridad
+- Registra los controles de seguridad faltantes como defectos
+type: Question

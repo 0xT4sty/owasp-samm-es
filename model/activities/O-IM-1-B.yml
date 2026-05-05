@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Incident Response, Level 1
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 390bec725b8344a289d5386026925947
+
+#Link to the practice level that this activity belongs to
+level: 817dd6acaf85496aa005393e0e6c3e70
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: b082664b8815407d825b82cf23fa88ea
+
+#The title of this activity
+title: Crear un plan de respuesta ante incidentes
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Capacidad para resolver eficientemente la mayoría de incidentes de seguridad comunes
+
+#A one sentence description of the activity
+shortDescription: Identificar roles y responsabilidades para la respuesta ante incidentes.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  El primer paso es reconocer la competencia en respuesta ante incidentes como tal, y definir un propietario responsable. Proporciónale el tiempo y los recursos que necesita para mantenerse al día con el estado actual de las mejores prácticas en tratamiento de incidentes y las herramientas forenses.
+
+  En este nivel de madurez, es posible que no hayas establecido un equipo dedicado de respuesta ante incidentes, pero has definido los participantes del proceso (generalmente diferentes roles). Asigna un único punto de contacto para el proceso, conocido por todas las partes interesadas relevantes. Asegúrate de que el punto de contacto sabe cómo comunicarse con cada participante, y define las responsabilidades de guardia para aquellos que las tengan.
+
+  Cuando ocurran incidentes de seguridad, documenta todas las acciones realizadas. Protege esta información del acceso no autorizado.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

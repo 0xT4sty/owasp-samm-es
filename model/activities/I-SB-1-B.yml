@@ -1,0 +1,56 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 2f7b501627954c6cb03342196b2065a7
+
+#Link to the practice level that this activity belongs to
+level: b29ab542cc674901a19cf5f3c0c4be18
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: bed0489cae4e4401b1d44d56ad36c109
+
+#The title of this activity
+title: Identificar dependencias de la aplicación
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Información disponible sobre problemas de seguridad conocidos en las dependencias
+
+#A one sentence description of the activity
+shortDescription: Crear registros con Lista de Materiales de sus aplicaciones y analizar estos oportunamente.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Mantener un registro de todas las dependencias utilizadas en todo el entorno de producción objetivo. Esto se denomina a veces Lista de Materiales (BOM). Considere que diferentes componentes de la aplicación pueden consumir dependencias completamente distintas. Por ejemplo, si el paquete de software es una aplicación web, cubra tanto el código de la aplicación del lado del servidor como los scripts del lado del cliente. Al crear estos registros, considere las diversas ubicaciones donde se pueden especificar las dependencias, como archivos de configuración, el directorio del proyecto en disco, una herramienta de gestión de paquetes o el código actual (por ejemplo, a través de un IDE que admita la enumeración de dependencias).
+
+  Recopile la siguiente información sobre cada dependencia:
+
+  * Dónde se utiliza o se referencia
+  * Versión utilizada
+  * Licencia
+  * Información de origen (enlace al repositorio, nombre del autor, etc.)
+  * Estado de soporte y mantenimiento de la dependencia
+
+  Revise los registros para descubrir cualquier dependencia con vulnerabilidades conocidas y actualícelas o reemplácelas según corresponda.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: PDD.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Ingeniero de Seguridad
+- Desarrollador
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,23 @@
+# ===========================================================
+# OWASP SAMM2 Activity Stream template/sample
+# ===========================================================
+#Link to the security practice that this stream belongs to
+practice: f9269aebfe2c4d5b9293ba42a40a93ac
+
+#Unique identifier to refer to this stream
+id: 17c90203f8354c3594eea22759e375a9
+
+#Official stream name
+name: Perfil de Riesgo de Aplicación
+
+#Stream letter, A or B
+letter: A
+
+#Multi-paragraph explanation of the stream
+description: Un perfil de riesgo de aplicación ayuda a identificar qué aplicaciones pueden suponer una amenaza grave para la organización si fueran atacadas o comprometidas.
+
+#Relative order of the stream within the security stream  (A=1 ; B=2)
+order: 1
+
+#Type Classification of the Document
+type: Stream

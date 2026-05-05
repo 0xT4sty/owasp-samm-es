@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 94bb47791e3d462cbf5f71ebb1a1327a
+
+#Link to the practice level that this activity belongs to
+level: 4e54705272fa4f1f9977b1f9011f585d
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: ef0b56870b734b13868697017a9b605e
+
+#The title of this activity
+title: Identificar el apetito de riesgo de la organización
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Comprensión común de la postura de seguridad de tu organización
+
+#A one sentence description of the activity
+shortDescription: Identificar los impulsores organizacionales en relación con la tolerancia al riesgo de la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Comprender, basándose en la exposición al riesgo de aplicaciones, qué amenazas existen o pueden existir, así como cuál es el nivel de tolerancia de la dirección ejecutiva ante estos riesgos. Esta comprensión es un componente clave para determinar las prioridades de aseguramiento de seguridad del software. Para identificar estas amenazas, entrevistar a propietarios de negocio y partes interesadas, y documentar impulsores específicos de los sectores en los que opera la organización, así como impulsores específicos de la organización. La información recopilada incluye escenarios de peor caso que podrían impactar a la organización, así como oportunidades donde un ciclo de vida de desarrollo de software optimizado y aplicaciones más seguras podrían proporcionar una ventaja competitiva o crear oportunidades adicionales.
+
+  La información recopilada proporciona una línea base para que la organización desarrolle y promueva su programa de seguridad de aplicaciones. Los elementos del programa se priorizan para abordar las amenazas y oportunidades más importantes para la organización. La línea base se divide en varios factores de riesgo e impulsores vinculados directamente a las prioridades de la organización y se utiliza para ayudar a construir un perfil de riesgo de cada aplicación desarrollada internamente, documentando cómo pueden impactar a la organización si se ven comprometidas.
+
+  La línea base y los factores de riesgo individuales deben publicarse y ponerse a disposición de los equipos de desarrollo de aplicaciones para garantizar un proceso más transparente de creación de perfiles de riesgo de aplicaciones e incorporación de las prioridades de la organización en el programa. Además, estos objetivos deben proporcionar un conjunto de metas que deben utilizarse para asegurar que todas las mejoras del programa de seguridad de aplicaciones proporcionen apoyo directo a las necesidades actuales y futuras de la organización.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

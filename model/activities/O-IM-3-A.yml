@@ -1,0 +1,51 @@
+# ===========================================================
+# OWASP SAMM Activity Description - Incident Detection, Level 3
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: ff8a6a08dc684f38ab74b9db9584f0a5
+
+#Link to the practice level that this activity belongs to
+level: 6fe1973911bf4e54b018da10a5aa80a1
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 11dd0c95f8914b6cb850a27f0557a9dd
+
+#The title of this activity
+title: Mejorar el proceso de detección de incidentes
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Capacidad de detectar oportunamente los incidentes de seguridad
+
+#A one sentence description of the activity
+shortDescription: Utilizar un proceso de detección de incidentes gestionado proactivamente.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Asegurar que la documentación del proceso incluya medidas de mejora continua del proceso. Verificar la continuidad de la mejora del proceso (por ejemplo, mediante el seguimiento de cambios).
+
+  Asegurar que la lista de verificación para la detección de eventos sospechosos esté correlacionada al menos desde: (i) fuentes y bases de conocimiento externas a la empresa (por ejemplo, nuevos anuncios de vulnerabilidades que afecten a las tecnologías utilizadas), (ii) incidentes de seguridad anteriores, y (iii) resultados del modelo de amenazas.
+
+  Utilizar correlación de registros para la detección de incidentes en todos los escenarios de incidentes razonables. Si los datos de registro necesarios para la detección de incidentes no están disponibles, documentar su ausencia como un defecto, priorizarlo y gestionarlo de acuerdo con el proceso de Gestión de Defectos establecido.
+
+  La calidad de la detección de incidentes no depende de la hora o el día del evento. Si los eventos de seguridad no se reconocen y se resuelven dentro de un tiempo especificado (por ejemplo, 20 minutos), asegurar que se generen notificaciones adicionales de acuerdo con una ruta de escalado establecida.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

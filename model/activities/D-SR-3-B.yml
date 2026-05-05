@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8c1dcd10821f4f2baed52fdc83d93cf6
+
+#Link to the practice level that this activity belongs to
+level: f8b6eebc0662477f9286aa4f6068e364
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: a9f56795ac84426c9e45f9471e82a8d7
+
+#The title of this activity
+title: Alinear metodología de seguridad con proveedores
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Alineación de prácticas de desarrollo de software con proveedores para limitar riesgos de seguridad
+
+#A one sentence description of the activity
+shortDescription: Garantizar una cobertura de seguridad adecuada para proveedores externos proporcionando objetivos claros.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  La mejor manera de minimizar el riesgo de problemas en software es alinear al máximo e integrar estrechamente entre las diferentes partes. Desde la perspectiva de procesos, esto significa utilizar paradigmas de desarrollo similares e introducir hitos regulares para garantizar una alineación adecuada y un progreso cualitativo. Desde la perspectiva de herramientas, esto podría significar utilizar entornos de construcción, verificación e implementación similares, e intercambiar otras herramientas de apoyo (p. ej., requisitos, herramientas de arquitectura o repositorios de código).
+
+  En caso de que los proveedores no puedan cumplir los objetivos que haya establecido, implemente controles compensatorios para que, en general, cumpla sus objetivos. Ejecute actividades adicionales (p. ej., evaluación de amenazas antes de iniciar el ciclo de implementación real) o implemente herramientas adicionales (p. ej., análisis de bibliotecas de terceros en la admisión de soluciones). Cuanto más se desvíen los proveedores de sus requisitos, más trabajo será necesario para compensar.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

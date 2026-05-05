@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: c404aa4f711e4f4e9e71faea22f7fb5c
+
+#Link to the practice level that this activity belongs to
+level: 437d447b3f11427592e938dbde53c7da
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 6e7a618abd564df5bb784ca54893bbee
+
+#The title of this activity
+title: Definir políticas y estándares
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Expectativa clara del nivel mínimo de seguridad en la organización
+
+#A one sentence description of the activity
+shortDescription: Determinar una línea base de seguridad que represente las políticas y estándares de la organización.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Desarrollar una biblioteca de políticas y estándares para gobernar todos los aspectos del desarrollo de software en la organización. Las políticas y estándares se basan en estándares de la industria existentes y son apropiados para el sector de la organización. Debido al amplio conjunto de limitaciones específicas de cada tecnología y prácticas recomendadas, revisar los estándares propuestos con los distintos equipos de producto. Con el objetivo general de aumentar la seguridad de las aplicaciones e infraestructura informática, invitar a los equipos de producto a ofrecer retroalimentación sobre cualquier aspecto de los estándares que no fuera viable o rentable implementar, así como oportunidades para que los estándares avancen con poco esfuerzo por parte de los equipos de producto.
+
+  Para las políticas, enfatizar definiciones de alto nivel y aspectos de la seguridad de aplicaciones que no dependan de tecnologías específicas o entornos de alojamiento. Centrarse en objetivos más amplios de la organización para proteger la integridad de su entorno informático, la seguridad y privacidad de los datos, y la madurez de los ciclos de vida del desarrollo de software. En organizaciones más grandes, las políticas pueden establecer requisitos específicos basados en la clasificación de datos o la funcionalidad de la aplicación, pero no deben ser lo suficientemente detalladas como para ofrecer orientación específica de la tecnología.
+
+  Para los estándares, incorporar los requisitos establecidos por las políticas y centrarse en la orientación de implementación específica de la tecnología destinada a capturar y aprovechar las características de seguridad de diferentes lenguajes de programación y marcos de trabajo. Los estándares requieren aportación de desarrolladores sénior y arquitectos considerados expertos en diversas tecnologías utilizadas por la organización. Crearlos en un formato que permita actualizaciones periódicas. Etiquetar o marcar requisitos individuales con la política o un requisito de terceros, para facilitar y hacer más eficiente el mantenimiento y las auditorías.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+#Internal notes that might help the author
+notes:
+#References to other activities that may be related to this one
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 79754453c74b4143b20a57d0efdaab56
+
+#Link to the practice level that this activity belongs to
+level: 41c8e63716c34f1eaf09b8cad70cfbaf
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 5e1dd310e28449058046c7af0fe46fce
+
+#The title of this activity
+title: Promover herramientas y tecnologías preferidas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Tecnologías con nivel de seguridad apropiado disponibles para los equipos de producto
+
+#A one sentence description of the activity
+shortDescription: Estandarizar las tecnologías y marcos de trabajo a utilizar en las diferentes aplicaciones.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Identificar las tecnologías, marcos de trabajo y herramientas de uso común en los proyectos de software de la organización, enfocándose en capturar las tecnologías de alto nivel.
+
+  Crear una lista y compartirla en toda la organización de desarrollo como tecnologías recomendadas. Al seleccionarlas, considerar el historial de incidentes, trayectoria en la respuesta a vulnerabilidades, adecuación de la funcionalidad para la organización, complejidad excesiva en el uso del componente de terceros y conocimiento suficiente dentro de la organización.
+
+  Desarrolladores seniors y arquitectos crean esta lista, incluyendo aportaciones de gestores y auditores de seguridad. Compartir esta lista de componentes recomendados con la organización de desarrollo. En última instancia, el objetivo es proporcionar configuraciones predeterminadas bien establecidas para los equipos de proyecto. Realizar una revisión periódica de estas tecnologías en cuanto a seguridad y adecuación.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

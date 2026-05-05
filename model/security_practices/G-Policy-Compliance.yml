@@ -1,0 +1,38 @@
+# ===========================================================
+# OWASP SAMM2 Security Practice template/sample
+# ===========================================================
+#Link to the model, using its unique identifier
+function: 102ad02df5dc4a8eb3837ef4ca2c1af4
+
+#Unique identifier (GUID) used to refer to this practice.
+#Please generate another identifier for your specific practice.
+id: be9e7ddb98b84abe8b9e185b979ccf60
+
+#Official name of this practice
+name: Política y Cumplimiento Normativo
+
+#Abbreviation of this practice
+shortName: PC
+
+#A one sentence description of the security practice
+shortDescription: Esta práctica impulsa la adhesión a estándares y regulaciones internos y externos.
+
+#A multi-paragraph description of the security practice
+longDescription: |
+  La práctica de Política y Cumplimiento Normativo (PC) se enfoca en comprender y cumplir los requisitos legales y normativos externos, mientras impulsa estándares de seguridad internos para garantizar el cumplimiento de una manera alineada con el propósito empresarial de la organización.
+
+  Un tema impulsor para la mejora dentro de esta práctica es describir los estándares de la organización y las obligaciones de terceros como requisitos de aplicación, permitiendo auditorías eficientes y automatizadas que pueden aprovecharse dentro del SDLC y demostrar continuamente que se cumplen todas las expectativas.
+
+  En forma sofisticada, la provisión de esta práctica implica una comprensión en toda la organización de los estándares internos y los factores de cumplimiento externo, manteniendo además puntos de control de baja latencia con los equipos de proyecto para garantizar que ningún proyecto funcione fuera de las expectativas sin visibilidad.
+
+#The relative order of this practice in the business function
+order: 2
+
+#Who's the "owner" of this practice
+assignee: Yan Kravchenko
+
+#Indication of progress to keep track of overall status
+progress: 90
+
+#Type Classification of the Document
+type: Practice

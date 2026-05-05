@@ -1,0 +1,49 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: efb5d1f275504173899da345ef5bbe8e
+
+#Link to the practice level that this activity belongs to
+level: 812abdd0a2b54366a497919f8463911a
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 7003146cf1a1450293001754fe74787d
+
+#The title of this activity
+title: Automatizar pruebas de requisitos de seguridad
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Detección oportuna y fiable de violaciones a requisitos de seguridad
+
+#A one sentence description of the activity
+shortDescription: Realizar pruebas de regresión (con pruebas unitarias de seguridad).
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Escribir y automatizar pruebas de regresión para todos los errores identificados (y corregidos) para garantizar que se conviertan en un conjunto de pruebas que evite que se introduzcan problemas similares en versiones posteriores. Las pruebas unitarias de seguridad deben verificar dinámicamente (es decir, en tiempo de ejecución) que los componentes funcionan como se espera y deben validar que los cambios de código se implementan correctamente.
+
+  Una buena práctica para desarrolladores es construir casos de prueba de seguridad como un conjunto genérico de pruebas de seguridad que forma parte del marco de pruebas unitarias existente. Un conjunto genérico de pruebas de seguridad podría incluir casos de prueba de seguridad para validar requisitos positivos y negativos de controles de seguridad tales como Identidad, Autenticación y Control de Acceso, Validación de Entrada y Codificación, Gestión de Usuarios y Sesiones, Manejo de Errores y Excepciones, Cifrado, y Auditoría y Registro. Verificar la ejecución correcta de las pruebas de seguridad lo antes posible. Si es viable, por ejemplo, considerar el paso de pruebas de seguridad como parte de los requisitos de fusión antes de permitir que el código nuevo entre en la base de código principal. Alternativamente, considerar su aprobación como un requisito para validar una compilación.
+
+  Para pruebas funcionales de seguridad, utilizar pruebas a nivel unitario para la funcionalidad de controles de seguridad a nivel de componente de software, tales como funciones, métodos o clases. Por ejemplo, un caso de prueba podría verificar la validación de entrada y salida (p. ej., saneamiento de variables) y comprobaciones de límites para variables aseverando la funcionalidad esperada del componente.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

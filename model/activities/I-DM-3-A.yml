@@ -1,0 +1,54 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: a5b57fc5fa0441b7b23f599b506c5752
+
+#Link to the practice level that this activity belongs to
+level: 5a25ae9bc9134d6387128ea925c81845
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: d955a7b3fbfc4b6aa5b327af9e01c377
+
+#The title of this activity
+title: Aplicar un SLA para la gestión de defectos
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Garantía de que los defectos de seguridad se gestionen dentro de los SLA predefinidos
+
+#A one sentence description of the activity
+shortDescription: Aplicar los SLA predefinidos e integrar su sistema de gestión de defectos con otras herramientas relevantes.
+
+#A multi-paragraph description of the activity
+longDescription: |-
+  Implementar alertas automatizadas sobre defectos de seguridad si el tiempo de corrección incumple los SLA definidos. Garantizar que estos defectos se transfieran automáticamente al proceso de gestión de riesgos y se califiquen mediante una metodología cuantitativa coherente. Evaluar cómo defectos particulares se influyen o amplifican mutuamente no solo a nivel de equipos separados, sino a nivel de toda la organización. Utilizar el conocimiento de la cadena de ataque completa para priorizar, introducir y realizar seguimiento de controles compensadores que mitiguen los riesgos empresariales respectivos.
+
+  Integre su sistema de gestión de defectos con las herramientas automatizadas introducidas por otras prácticas, por ejemplo:
+
+  * Build y Deployment: Interrumpir el proceso de build/deployment si defectos de seguridad por encima de cierta gravedad afectan al artefacto final, a menos que alguien firme explícitamente la excepción.
+  * Monitorización: Si es posible, garantizar que el abuso del defecto de seguridad en el entorno de producción se reconozca y alerte.
+
+#The output of this particular activity
+results:
+- result1
+- result2
+metrics:
+- metric1
+- metric2
+costs: Por determinar.
+
+#The (standard) roles involved in the implementation of this activity
+personnel:
+- Administrador
+- Ingeniero de Seguridad
+- Oficial de Seguridad
+- Product Owner
+- Manager
+notes: Ninguno
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity

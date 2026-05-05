@@ -1,0 +1,50 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: b7487370a07543cbb02ddb60c055d92f
+
+#Link to the practice level that this activity belongs to
+level: 67fcd33f84364ef68fb88aba77de1a63
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 62237ae79ab84a6687de2885b1e3d608
+
+#The title of this activity
+title: Verificar estructuralmente la arquitectura frente a las amenazas identificadas
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Todas las amenazas identificadas para la aplicación se gestionan adecuadamente.
+
+#A one sentence description of the activity
+shortDescription: Analizar la arquitectura frente a amenazas conocidas.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Revisar sistemáticamente cada amenaza identificada durante las actividades de evaluación de amenazas y examinar cómo la arquitectura las mitiga. Utilizar un proceso estandarizado para analizar arquitecturas de sistemas y el flujo de datos dentro de las mismas. Esto normalmente se vincula al modelo de amenazas utilizado (p. ej. STRIDE) para identificar los objetivos de seguridad relevantes que aborden cada tipo de amenaza. Para cada amenaza, identificar las características a nivel de diseño de la arquitectura que la contrarrestan y evaluar su efectividad en hacerlo.
+
+  Donde sea posible, revisar los registros de decisiones arquitectónicas para comprender las restricciones arquitectónicas e intercambios realizados durante el diseño. Considerar su impacto junto con cualquier supuesto de seguridad en el que se basa el funcionamiento seguro del sistema y reevaluarlos.
+
+  Enriquecer el modelo de amenazas previamente creado de manera que cada amenaza y su impacto estimado se vinculen a la correspondiente contramedida. Producir un documento de mapeo, o un panel en una herramienta especializada, para poner la información disponible y visible a los actores interesados relevantes.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+- 1ceadbb5a0024e2599821e7ce756f3a4   #D-TA-1-B
+
+#Type Classification of the Document
+type: Activity

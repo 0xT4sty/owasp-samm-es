@@ -1,0 +1,47 @@
+# ===========================================================
+# OWASP SAMM Activity Description
+# ===========================================================
+#Link to the stream that this activity belongs to
+stream: 8c1dcd10821f4f2baed52fdc83d93cf6
+
+#Link to the practice level that this activity belongs to
+level: 1a55b2c4666f4336a3f5c12c5bb4a1e9
+
+#Unique identifier (GUID) used to refer to this activity.
+#Please generate another identifier for your specific activity.
+id: 5d5e3d9beab9498ca1ce66d3a53a81c6
+
+#The title of this activity
+title: Discutir responsabilidades de seguridad con proveedores
+
+#Describe the benefit that is achieved by implementing this activity
+benefit: Responsabilidades de seguridad claramente definidas de sus proveedores de software
+
+#A one sentence description of the activity
+shortDescription: Integrar la seguridad en los acuerdos con proveedores para garantizar el cumplimiento de los requisitos organizacionales.
+
+#A multi-paragraph description of the activity
+longDescription: |
+  Aumente su confianza en la capacidad de sus proveedores para la seguridad del software. Discuta responsabilidades concretas y expectativas de sus proveedores y de su propia organización, y establezca un contrato con el proveedor. Las responsabilidades pueden ser requisitos de calidad específicos o tareas particulares, y el servicio mínimo puede detallarse en un Acuerdo de Nivel de Servicio (SLA). Un ejemplo de requisito de calidad es que entregarán software protegido contra OWASP Top 10, y en caso de detectarse problemas, estos serán corregidos. Un ejemplo de tarea es que deben realizar análisis de código estático continuo, o realizar una prueba de penetración independiente antes de una versión principal. El acuerdo estipula responsabilidades y límites en caso de que surja un problema importante.
+
+  Una vez que haya implementado esto para algunos proveedores, trabaje hacia un acuerdo estándar con proveedores que forme la base de sus negociaciones. Puede desviarse de este acuerdo estándar caso por caso, pero le ayudará a garantizar que no pase por alto temas importantes.
+
+#The output of this particular activity
+results:
+
+#The different metrics that can be used to measure the success of the activity
+metrics:
+
+#A description of the costs required to implement the activity
+costs:
+#The (standard) roles involved in the implementation of this activity
+personnel:
+
+#Internal notes that might help the author
+notes:
+
+#References to other activities that are prerequisites to implement this one.
+relatedActivities:
+
+#Type Classification of the Document
+type: Activity
