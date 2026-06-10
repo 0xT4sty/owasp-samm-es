@@ -5,3 +5,6 @@ GRAPH_REPORT.md
 .venv/
 source/
 .translation_cache.json
+__pycache__/
+/SAMM_spreadsheet.xlsx
+/SAMM_spreadsheet_ES.xlsx

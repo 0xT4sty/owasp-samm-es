@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Publish release artifacts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install openpyxl PyYAML
+
+      - name: Package translated model
+        run: tar -czf samm-es.tar.gz model
+
+      - name: Generate Spanish spreadsheet
+        run: python generate_spreadsheet.py --version "${GITHUB_REF_NAME}"
+
+      - name: Create GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          artifacts: "samm-es.tar.gz,SAMM_spreadsheet_ES.xlsx"
+          generateReleaseNotes: true

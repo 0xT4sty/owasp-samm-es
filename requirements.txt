@@ -1,0 +1,8 @@
+# translate.py
+anthropic
+requests
+ruamel.yaml
+
+# generate_spreadsheet.py
+openpyxl>=3.1
+PyYAML
